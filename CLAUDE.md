@@ -15,3 +15,5 @@ Süs: kullanıcı en çok krem/altın mum boya çizimlerini (`crayon`: star, bow
 Güncel varsayılan (26 Kasım): STYLE_GUIDE §12 — insets/polaroid yok; bantlar + sola yaslı caption + büyük harf pin.
 
 Kalite: çıktılar 1440×1920 + keskinleştirme; grade'de fade ≈5 (fazlası görüntüyü soluk/bulanık gösteriyor). Saatleri ortala, yıldızları bol kullan.
+
+Stil D (13 Aralık, STYLE_GUIDE §13): tereyağı sarısı dev başlık, badge'li mesaj balonu, altın yıldız (`gold`), sarı pin, tireli liste, italik serif not. Kullanıcının en yeni beğendiği set — yeni postlarda bunu temel al.

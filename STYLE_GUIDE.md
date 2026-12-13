@@ -100,3 +100,14 @@ Düğme sticker'ları kullanıcı tarafından beğenilmedi — kullanma.
 - Süsler (mum boya yıldız/kalp, beyaz küçük yıldız, şeffaf saat) korunur.
 - Saatler yatayda ortalı (x=0.5), boş alana; slayt başına 5–7 süs (mum boya yıldız + küçük beyaz yıldız).
 - Çıktı 1440×1920, keskinleştirme açık, JPEG q98 — fade düşük (≈5) tut, net görünsün.
+
+## 13. Stil D — Pinterest "day in a life" seti (13 Aralık referansları)
+| Öğe | Görünüm | Araçtaki karşılığı |
+|---|---|---|
+| Dev tereyağı sarısı başlık | Yuvarlak geometrik kalın sans, açık sarı `#FFF3B0`, tüm fotoğrafı kaplar; altında aynı renkte küçük "as a ..." | `title` + `font: round_bold`, `color: butter`; `label` + `font: round_bold` |
+| Mesaj balonu + köşe emojisi | Beyaz/açık gri iMessage balonu ("day in a life", "audiobooks 🎧🎀", "choosing : comfort"), sağ üst köşesinde 💌 | `bubble` + `badge: "💌"`, `tail: left|right` |
+| Altın varak yıldızlar | Büyük, kabarık, dokulu altın yıldızlar; iki fotoğrafın birleşim çizgisinde, iki yanda | `gold` (`size` ≈0.2, `rotate`) |
+| Sarı pin hapı | Krem-sarı zemin, siyah yazı: "📍 creating cozy spaces" | `pill` + `bg: butter` |
+| Tireli liste | Beyaz sade sans, "-reading different genres" gibi alt alta | `caption` + `align: left`, satırlar `\n` |
+| İtalik serif not | Beyaz italik serif cümle ("always struggled with audiobooks...") | `caption` + `font: serif_italic`, size ≈0.055 |
+| Ekran görüntüsü kartı | Podcast/audiobook ekranı köşeleri yuvarlak, çerçevesiz kart olarak | `insets` + `frame: rounded` (polaroid değil) |

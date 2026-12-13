@@ -31,7 +31,8 @@ PALETTE = {
     "star_yellow": "#FFD34E",
     "pop_pink": "#F7A1B9",
     "tag_bg": "#F9CFDD",
-    "crayon": "#F4E2A3",     # stil: krem/altın mum boya çizimleri
+    "crayon": "#F4E2A3",
+    "butter": "#FFF3B0",     # stil D: başlık ve sarı pin zemini     # stil: krem/altın mum boya çizimleri
     "pastel_lilac": "#DCD3F7",
     "pastel_pink": "#F9D4EE",
     "pastel_butter": "#FBF5C4",     # stil C: pembe vurgu etiketi zemini
@@ -47,6 +48,8 @@ FONT_FILES = {
     "sans_light": "Inter-Light.otf",
     "sans_medium": "Inter-Medium.otf",      # flip-clock rakamları
     "sans_bold": "Inter-SemiBold.otf",      # stil C: beyaz kalın başlık
+    "round_bold": "Poppins-SemiBold.ttf",   # stil D: tereyağı sarısı dev başlık
+    "serif_italic": "CormorantGaramond-Italic.ttf",  # stil D: italik serif açıklama
     "hand": "Caveat.ttf",                   # el yazısı notlar / checklist (Türkçe karakter destekli)
 }
 
@@ -428,8 +431,9 @@ def el_pill(base, e, W, H):
     y0 = e.get("y", 0.9) * H - h / 2
     layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], radius=h * 0.32, fill=(255, 255, 255, e.get("alpha", 70)))
-    ink = rgba(e.get("color", "white"))
+    bg = rgba(e["bg"], e.get("alpha", 240)) if e.get("bg") else (255, 255, 255, e.get("alpha", 70))
+    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], radius=h * 0.32, fill=bg)
+    ink = rgba(e.get("color", "#111111" if e.get("bg") else "white"))
     if icon_w:
         px, py, pr = x0 + pad_x + f.size * 0.3, y0 + h / 2 - f.size * 0.12, f.size * 0.3
         lw = max(2, int(f.size * 0.08))
@@ -742,7 +746,39 @@ def el_bubble(base, e, W, H):
     draw_line(layer, (x0 + px, y0 + py), txt, f, rgba(e.get("color", "#111111")))
     if e.get("top"):
         draw_line(layer, (x0 + h * 0.1, y0 - f.size * 0.95), e["top"], font("sans", f.size * 0.8), (0, 0, 0, 255))
+    if e.get("badge"):
+        em = _emoji_img(e["badge"], f.size * 1.0)
+        if em:
+            em = em.rotate(-12, resample=Image.BICUBIC, expand=True)
+            layer.alpha_composite(em, (int(x0 + w - em.width * 0.7), int(y0 - em.height * 0.55)))
     shadowed(base, layer, h * 0.1, e.get("shadow", 40))
+
+
+def el_gold(base, e, W, H):
+    """Altın varak yıldız sticker'ı: kabarık, parlak, hafif dokulu (5 köşe, yuvarlak uçlar)."""
+    import numpy as np
+    s = int(e.get("size", 0.16) * W)
+    S = s * 2
+    c = S / 2
+    mask = Image.new("L", (S, S), 0)
+    ImageDraw.Draw(mask).polygon(_star_points(c, c, S * 0.47, -90 + e.get("rotate", 0), 0.48), fill=255)
+    mask = mask.filter(ImageFilter.GaussianBlur(S * 0.03)).point(lambda v: 255 if v > 120 else 0).filter(ImageFilter.GaussianBlur(1.5))
+    hmap = np.array(mask.filter(ImageFilter.GaussianBlur(S * 0.05)), float) / 255
+    gy, gx = np.gradient(hmap)
+    light = np.clip(1.0 + (-gx - gy) * S * 1.1, 0.55, 1.45)
+    rng = np.random.default_rng(int(e.get("x", 0.5) * 1000))
+    grain = 1 + rng.normal(0, 0.07, (S, S))
+    base_col = np.array([212, 175, 96], float)
+    rgb = np.clip(base_col[None, None, :] * (light * grain)[..., None], 0, 255)
+    yy, xx = np.mgrid[0:S, 0:S].astype(float)
+    hl = np.exp(-(((xx - c * 0.75) ** 2 + (yy - c * 0.6) ** 2) / (2 * (S * 0.12) ** 2)))
+    rgb = np.clip(rgb + hl[..., None] * np.array([70, 60, 30]), 0, 255)
+    img = Image.fromarray(rgb.astype("uint8"), "RGB").convert("RGBA")
+    img.putalpha(mask)
+    img = img.resize((s, s), Image.LANCZOS)
+    layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    layer.alpha_composite(img, (int(e.get("x", 0.5) * W - s / 2), int(e.get("y", 0.5) * H - s / 2)))
+    shadowed(base, layer, s * 0.05, e.get("shadow", 120))
 
 
 ELEMENTS = {
@@ -750,7 +786,7 @@ ELEMENTS = {
     "clock": el_clock, "star": el_star, "pill": el_pill, "emoji": el_emoji,
     "title": el_title, "hand": el_hand, "doodle": el_doodle,
     "tag": el_tag, "search": el_search, "folder": el_folder,
-    "crayon": el_crayon, "bubble": el_bubble,
+    "crayon": el_crayon, "bubble": el_bubble, "gold": el_gold,
 }
 
 

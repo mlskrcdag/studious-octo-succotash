@@ -1,0 +1,42 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/prs_kahve_kosesi.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "title",
+   "text": "benimle\nbir\ngün",
+   "font": "round_bold",
+   "color": "butter",
+   "x": 0.5,
+   "y": 0.4,
+   "size": 0.2,
+   "line_height": 0.95,
+   "shadow": 60
+  },
+  {
+   "type": "label",
+   "text": "ev ofisi edition",
+   "font": "round_bold",
+   "color": "butter",
+   "x": 0.62,
+   "y": 0.67,
+   "size": 0.045,
+   "align": "center",
+   "shadow": 60
+  }
+ ]
+}

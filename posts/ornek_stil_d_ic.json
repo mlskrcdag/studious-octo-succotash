@@ -1,0 +1,76 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/prs_nespresso.jpg",
+  "photos/prs_kahve_dokum.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.6
+  ],
+  [
+   0.5,
+   0.45
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "bubble",
+   "text": "günün ilk kahvesi",
+   "badge": "💌",
+   "x": 0.4,
+   "y": 0.44,
+   "size": 0.042,
+   "tail": "left"
+  },
+  {
+   "type": "gold",
+   "x": 0.1,
+   "y": 0.5,
+   "size": 0.2,
+   "rotate": -8
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.5,
+   "size": 0.2,
+   "rotate": 10
+  },
+  {
+   "type": "pill",
+   "text": "sabah ritüelim",
+   "bg": "butter",
+   "x": 0.5,
+   "y": 0.555,
+   "size": 0.038
+  },
+  {
+   "type": "caption",
+   "text": "-tarçın her zaman\n-süt köpüğü\n-sessiz bir sabah",
+   "x": 0.56,
+   "y": 0.68,
+   "align": "left",
+   "size": 0.038,
+   "width": 0.5,
+   "shadow": 220
+  },
+  {
+   "type": "caption",
+   "text": "kahvesiz bir sabahı hiç denemedim, denemeyeceğim de!",
+   "font": "serif_italic",
+   "x": 0.3,
+   "y": 0.86,
+   "size": 0.055,
+   "width": 0.5,
+   "shadow": 220
+  }
+ ]
+}

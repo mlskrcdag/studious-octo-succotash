@@ -26,10 +26,11 @@ Fotoğraflarını referans "day in my life" stiline göre düzenleyen küçük a
   - `label` — küçük ince yazı ("one", "6 am - 10 pm")
   - `clock` — `time: "08:22"`, `style: glass` (varsayılan: buzlu cam, şeffaf) `| solid`, `color`
   - `star` — `style: white | yellow | polka | twinkle` (4 köşeli parıltı + ışıma), `rotate`
-  - `pill` — konum/ay hapı, `icon: true/false`, `align: left` (x = sol kenar)
+  - `pill` — konum/ay hapı, `icon: true/false`, `align: left` (x = sol kenar), `bg` (ör. `butter`) ile renkli zemin + siyah yazı
 - `insets`: ana fotoğrafın üstüne polaroid kart(lar) — `photo, x, y, w, aspect, rotate, crop [l,t,r,b], focus, frame (polaroid | rounded | plain)`
   - `emoji` — tek emoji sticker: `text`, `size`, `rotate`
-  - `bubble` — iMessage mesaj balonu (`text`, `top` emojiler, `tail`)
+  - `bubble` — iMessage mesaj balonu (`text`, `top` emojiler, `badge` köşe emojisi, `tail`)
+  - `gold` — altın varak yıldız sticker (`size`, `rotate`)
   - `crayon` — krem mum boya çizim: `shape: star | bow | heart`
   - `tag` — pembe vurgu etiketi "[ ... ]"; `search` — arama çubuğu; `folder` — pembe klasör ikonu + etiket
   - `title` — büyük pembe sans başlık (`font: sans_bold`, `color: white` ile stil C) (`text` satırları `\n`, `size`, `color`)
