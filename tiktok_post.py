@@ -747,7 +747,7 @@ def el_bubble(base, e, W, H):
     if e.get("top"):
         draw_line(layer, (x0 + h * 0.1, y0 - f.size * 0.95), e["top"], font("sans", f.size * 0.8), (0, 0, 0, 255))
     if e.get("badge"):
-        em = _emoji_img(e["badge"], f.size * 1.0)
+        em = _emoji_img(e["badge"], f.size * 1.7)
         if em:
             em = em.rotate(-12, resample=Image.BICUBIC, expand=True)
             layer.alpha_composite(em, (int(x0 + w - em.width * 0.7), int(y0 - em.height * 0.55)))
