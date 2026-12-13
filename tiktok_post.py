@@ -51,6 +51,7 @@ FONT_FILES = {
     "round_bold": "Poppins-SemiBold.ttf",   # stil D: tereyağı sarısı dev başlık
     "serif_italic": "CormorantGaramond-Italic.ttf",  # stil D: italik serif açıklama
     "calibri_bold": "Carlito-Bold.ttf",     # Calibri ile birebir aynı ölçülerde açık kaynak eşdeğeri
+    "inter_bold": "Inter-Bold.otf",
     "hand": "Caveat.ttf",                   # el yazısı notlar / checklist (Türkçe karakter destekli)
 }
 
@@ -249,6 +250,8 @@ def el_caption(base, e, W, H):
     cx, cy = e.get("x", 0.5) * W, e.get("y", 0.5) * H
     align = e.get("align", "center")
     layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    bd = ImageDraw.Draw(layer)
+    asc, desc = f.getmetrics()
     for i, ln in enumerate(lines):
         tw = text_width(ln, f)
         if align == "left":
@@ -257,7 +260,13 @@ def el_caption(base, e, W, H):
             x = cx - tw
         else:
             x = cx - tw / 2
-        draw_line(layer, (x, cy - block_h / 2 + i * lh), ln, f, rgba(e.get("color", "white")))
+        y = cy - block_h / 2 + i * lh
+        if e.get("box"):
+            # TikTok tarzı satır arkası kutu
+            px, py = f.size * 0.35, f.size * 0.12
+            bd.rounded_rectangle([x - px, y - py, x + tw + px, y + asc + desc + py * 0.4],
+                                 radius=f.size * 0.3, fill=rgba(e["box"], e.get("box_alpha", 255)))
+        draw_line(layer, (x, y), ln, f, rgba(e.get("color", "white")))
     if e.get("backdrop"):
         # yazının arkasına yumuşak koyu hale: açık/karışık zeminlerde okunurluk
         a = layer.getchannel("A").filter(ImageFilter.MaxFilter(int(f.size * 0.5) | 1))
