@@ -52,9 +52,9 @@
    "x": 0.5,
    "y": 0.73,
    "width": 0.52,
-   "size": 0.038,
-   "shadow": 230,
-   "font": "calibri_bold"
+   "size": 0.035,
+   "shadow": 150,
+   "font": "round_bold"
   },
   {
    "type": "gold",

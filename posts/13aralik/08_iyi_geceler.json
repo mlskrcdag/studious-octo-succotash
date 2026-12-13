@@ -25,12 +25,12 @@
   {
    "type": "caption",
    "text": "eve geldim, toro'yu gezdirdim, devriliyorum",
-   "font": "calibri_bold",
+   "font": "round_bold",
    "x": 0.5,
    "y": 0.17,
    "width": 0.6,
-   "size": 0.038,
-   "shadow": 230
+   "size": 0.035,
+   "shadow": 150
   },
   {
    "type": "bubble",
