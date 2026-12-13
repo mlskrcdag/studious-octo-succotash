@@ -1,0 +1,98 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/c13_sac.jpg",
+  "photos/c13_kahvalti.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.15
+  ],
+  [
+   0.4,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "10:00",
+   "x": 0.5,
+   "y": 0.07,
+   "style": "solid",
+   "bg_alpha": 235
+  },
+  {
+   "type": "bubble",
+   "text": "sabah baya hareketli geçecek",
+   "badge": "⚡️",
+   "x": 0.5,
+   "y": 0.5,
+   "size": 0.045,
+   "tail": "left"
+  },
+  {
+   "type": "gold",
+   "x": 0.08,
+   "y": 0.5,
+   "size": 0.14,
+   "rotate": -8
+  },
+  {
+   "type": "gold",
+   "x": 0.93,
+   "y": 0.5,
+   "size": 0.13,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.88,
+   "y": 0.06,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.1,
+   "y": 0.1,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.9,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.08,
+   "y": 0.92,
+   "size": 0.055
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.15,
+   "y": 0.75,
+   "size": 0.02
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.85,
+   "y": 0.66,
+   "size": 0.018
+  }
+ ]
+}
