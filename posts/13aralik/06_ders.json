@@ -1,0 +1,115 @@
+{
+ "layout": "stack3",
+ "splits": [
+  0.33,
+  0.34,
+  0.33
+ ],
+ "photos": [
+  "photos/c13_studyo.jpg",
+  "photos/c13_tahta.jpg",
+  "photos/c13_ders.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.62
+  ],
+  [
+   0.5,
+   0.32
+  ],
+  [
+   0.5,
+   0.6
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "11:00",
+   "x": 0.5,
+   "y": 0.06
+  },
+  {
+   "type": "bubble",
+   "text": "derse geldim",
+   "badge": "🧘🏻‍♀️",
+   "x": 0.36,
+   "y": 0.335,
+   "size": 0.045,
+   "tail": "left"
+  },
+  {
+   "type": "caption",
+   "text": "akşama kadar buradayız, aşşıırrıı yorucu ama değer",
+   "x": 0.5,
+   "y": 0.73,
+   "width": 0.7,
+   "size": 0.044,
+   "shadow": 230
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.36,
+   "size": 0.14,
+   "rotate": -8
+  },
+  {
+   "type": "gold",
+   "x": 0.1,
+   "y": 0.67,
+   "size": 0.14,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.2,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.08,
+   "y": 0.55,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.92,
+   "y": 0.95,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.1,
+   "y": 0.92,
+   "size": 0.055
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.15,
+   "y": 0.15,
+   "size": 0.02
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.85,
+   "y": 0.5,
+   "size": 0.018
+  }
+ ]
+}
