@@ -1,26 +1,11 @@
 {
- "layout": "top_row",
+ "layout": "full",
  "photos": [
-  "photos/c13_yagmur.jpg",
-  "photos/c13_ders.jpg",
-  "photos/c13_geyik_rozet.jpg",
-  "photos/c13_cinnamon.jpg"
+  "photos/c13_yagmur.jpg"
  ],
  "focus": [
   [
    0.5,
-   0.35
-  ],
-  [
-   0.5,
-   0.6
-  ],
-  [
-   0.45,
-   0.45
-  ],
-  [
-   0.55,
    0.5
   ]
  ],
@@ -45,9 +30,9 @@
   {
    "type": "cutout",
    "photo": "photos/c13_ben_kesik.png",
-   "x": 0.45,
-   "y": 0.7,
-   "w": 0.82,
+   "x": 0.47,
+   "y": 1.0,
+   "w": 1.05,
    "outline": 0.008,
    "shadow": 110,
    "grade": {
@@ -70,14 +55,14 @@
    "type": "pill",
    "text": "13 Aralık",
    "bg": "butter",
-   "x": 0.5,
-   "y": 0.7,
+   "x": 0.8,
+   "y": 0.94,
    "size": 0.036
   },
   {
    "type": "gold",
    "x": 0.88,
-   "y": 0.7,
+   "y": 0.5,
    "size": 0.15,
    "rotate": 10
   },
@@ -105,8 +90,8 @@
   {
    "type": "crayon",
    "shape": "star",
-   "x": 0.08,
-   "y": 0.62,
+   "x": 0.82,
+   "y": 0.78,
    "size": 0.06
   },
   {
@@ -132,11 +117,10 @@
   },
   {
    "type": "gold",
-   "x": 0.12,
-   "y": 0.7,
+   "x": 0.1,
+   "y": 0.33,
    "size": 0.13,
    "rotate": -8
   }
- ],
- "split": 0.7
+ ]
 }
