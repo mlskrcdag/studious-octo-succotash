@@ -1,12 +1,23 @@
 {
- "layout": "full",
+ "layout": "top_row",
+ "split": 0.6,
  "photos": [
-  "photos/c13_ayna_kulaklik.jpg"
+  "photos/c13_ayna_kulaklik.jpg",
+  "photos/c13_canta.jpg",
+  "photos/c13_geyik_rozet.jpg"
  ],
  "focus": [
   [
    0.5,
-   0.5
+   0.55
+  ],
+  [
+   0.5,
+   0.4
+  ],
+  [
+   0.45,
+   0.45
   ]
  ],
  "grade": {
@@ -20,74 +31,85 @@
    "type": "clock",
    "time": "08:30",
    "x": 0.5,
-   "y": 0.1
+   "y": 0.05,
+   "size": 0.048
   },
   {
    "type": "bubble",
    "text": "günaydınn",
    "badge": "☀️",
    "x": 0.5,
-   "y": 0.2,
-   "size": 0.045,
+   "y": 0.125,
+   "size": 0.04,
    "tail": "left"
   },
   {
    "type": "caption",
    "text": "bugün 200 TT yoga eğitimine gidiyoruzz",
+   "font": "round_bold",
    "x": 0.5,
-   "y": 0.29,
+   "y": 0.19,
    "width": 0.62,
-   "size": 0.035,
-   "shadow": 150,
-   "font": "round_bold"
+   "size": 0.033,
+   "shadow": 170
+  },
+  {
+   "type": "clock",
+   "time": "08:40",
+   "x": 0.5,
+   "y": 0.655,
+   "size": 0.048
+  },
+  {
+   "type": "caption",
+   "text": "odamı topladım ve çantama yeni pin ekledim",
+   "font": "round_bold",
+   "x": 0.5,
+   "y": 0.725,
+   "width": 0.66,
+   "size": 0.033,
+   "shadow": 230
   },
   {
    "type": "gold",
-   "x": 0.88,
-   "y": 0.38,
-   "size": 0.15,
+   "x": 0.1,
+   "y": 0.6,
+   "size": 0.13,
+   "rotate": -8
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.6,
+   "size": 0.13,
    "rotate": 10
   },
   {
    "type": "crayon",
    "shape": "star",
    "x": 0.1,
-   "y": 0.15,
+   "y": 0.08,
    "size": 0.06
   },
   {
    "type": "crayon",
-   "shape": "star",
-   "x": 0.86,
-   "y": 0.6,
-   "size": 0.07
-  },
-  {
-   "type": "crayon",
    "shape": "heart",
-   "x": 0.12,
-   "y": 0.4,
-   "size": 0.05
+   "x": 0.9,
+   "y": 0.25,
+   "size": 0.06
   },
   {
    "type": "crayon",
    "shape": "star",
    "x": 0.92,
-   "y": 0.9,
-   "size": 0.06
+   "y": 0.95,
+   "size": 0.055
   },
   {
    "type": "star",
    "style": "white",
-   "x": 0.2,
-   "y": 0.06,
-   "size": 0.02
-  },
-  {
-   "type": "star",
-   "style": "white",
-   "x": 0.8,
-   "y": 0.22,
+   "x": 0.88,
+   "y": 0.1,
    "size": 0.018
   }
  ]
