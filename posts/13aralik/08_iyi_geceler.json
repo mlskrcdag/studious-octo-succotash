@@ -1,0 +1,101 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c13_gece.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.03,
+  "warmth": 0,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "22:00",
+   "x": 0.5,
+   "y": 0.08
+  },
+  {
+   "type": "caption",
+   "text": "eve geldim, toro'yu gezdirdim, devriliyorum",
+   "font": "calibri_bold",
+   "x": 0.5,
+   "y": 0.17,
+   "width": 0.6,
+   "size": 0.038,
+   "shadow": 230
+  },
+  {
+   "type": "bubble",
+   "text": "iyi geceler",
+   "badge": "🌙",
+   "x": 0.5,
+   "y": 0.27,
+   "size": 0.045,
+   "tail": "left"
+  },
+  {
+   "type": "gold",
+   "x": 0.88,
+   "y": 0.38,
+   "size": 0.14,
+   "rotate": 10
+  },
+  {
+   "type": "gold",
+   "x": 0.12,
+   "y": 0.08,
+   "size": 0.12,
+   "rotate": -8
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.88,
+   "y": 0.12,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.38,
+   "y": 0.85,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.1,
+   "y": 0.92,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.6,
+   "y": 0.4,
+   "size": 0.05
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.12,
+   "y": 0.22,
+   "size": 0.02
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.75,
+   "y": 0.22,
+   "size": 0.018
+  }
+ ]
+}
