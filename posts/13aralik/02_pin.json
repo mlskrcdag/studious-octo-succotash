@@ -55,9 +55,10 @@
    "text": "odamı topladım ve çantama yeni pin ekledim",
    "x": 0.6,
    "y": 0.2,
-   "width": 0.6,
-   "size": 0.044,
-   "shadow": 230
+   "width": 0.5,
+   "size": 0.038,
+   "shadow": 230,
+   "font": "calibri_bold"
   },
   {
    "type": "crayon",

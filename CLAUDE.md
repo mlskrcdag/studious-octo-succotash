@@ -17,3 +17,5 @@ Güncel varsayılan (26 Kasım): STYLE_GUIDE §12 — insets/polaroid yok; bantl
 Kalite: çıktılar 1440×1920 + keskinleştirme; grade'de fade ≈5 (fazlası görüntüyü soluk/bulanık gösteriyor). Saatleri ortala, yıldızları bol kullan.
 
 Stil D (13 Aralık, STYLE_GUIDE §13): tereyağı sarısı dev başlık, badge'li mesaj balonu, altın yıldız (`gold`), sarı pin, tireli liste, italik serif not. Kullanıcının en yeni beğendiği set — yeni postlarda bunu temel al.
+
+Caption fontu (13 Aralık): beyaz yazılar `font: calibri_bold` (Carlito = Calibri eşdeğeri), size ≈0.038.

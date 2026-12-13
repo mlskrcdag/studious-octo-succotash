@@ -50,6 +50,7 @@ FONT_FILES = {
     "sans_bold": "Inter-SemiBold.otf",      # stil C: beyaz kalın başlık
     "round_bold": "Poppins-SemiBold.ttf",   # stil D: tereyağı sarısı dev başlık
     "serif_italic": "CormorantGaramond-Italic.ttf",  # stil D: italik serif açıklama
+    "calibri_bold": "Carlito-Bold.ttf",     # Calibri ile birebir aynı ölçülerde açık kaynak eşdeğeri
     "hand": "Caveat.ttf",                   # el yazısı notlar / checklist (Türkçe karakter destekli)
 }
 
