@@ -1,0 +1,106 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c13_ayna_kulaklik.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "title",
+   "text": "benimle\nbir gün",
+   "font": "round_bold",
+   "color": "butter",
+   "x": 0.5,
+   "y": 0.19,
+   "size": 0.2,
+   "line_height": 0.95,
+   "shadow": 70
+  },
+  {
+   "type": "label",
+   "text": "yoga eğitimine gidiyoruz",
+   "font": "round_bold",
+   "color": "butter",
+   "x": 0.5,
+   "y": 0.375,
+   "size": 0.05,
+   "align": "center",
+   "shadow": 90
+  },
+  {
+   "type": "pill",
+   "text": "13 Aralık",
+   "bg": "butter",
+   "x": 0.78,
+   "y": 0.92,
+   "size": 0.036
+  },
+  {
+   "type": "gold",
+   "x": 0.88,
+   "y": 0.42,
+   "size": 0.15,
+   "rotate": 10
+  },
+  {
+   "type": "gold",
+   "x": 0.1,
+   "y": 0.06,
+   "size": 0.12,
+   "rotate": -10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.06,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.08,
+   "y": 0.38,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.92,
+   "y": 0.7,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.6,
+   "y": 0.45,
+   "size": 0.05
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.3,
+   "y": 0.04,
+   "size": 0.02
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.85,
+   "y": 0.3,
+   "size": 0.018
+  }
+ ]
+}
