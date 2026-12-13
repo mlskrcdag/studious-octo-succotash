@@ -216,6 +216,15 @@ def build_base(spec):
         w2 = W // 2
         canvas.paste(fit(load_r(1), w2, H - h1, foc[1]), (0, h1))
         canvas.paste(fit(load_r(2), W - w2, H - h1, foc[2]), (w2, h1))
+    elif layout == "top_row":           # üstte büyük foto, altta yan yana N küçük foto
+        h1 = int(H * split)
+        canvas.paste(fit(load_r(0), W, h1, foc[0]), (0, 0))
+        n = len(photos) - 1
+        x = 0
+        for i in range(1, len(photos)):
+            w = W - x if i == n else W // n
+            canvas.paste(fit(load_r(i), w, H - h1, foc[i]), (x, h1))
+            x += w
     elif layout == "stack3":            # üç yatay bant, üstten alta
         fr = spec.get("splits", [1 / 3, 1 / 3, 1 / 3])
         y = 0
@@ -791,12 +800,36 @@ def el_gold(base, e, W, H):
     shadowed(base, layer, s * 0.05, e.get("shadow", 120))
 
 
+def el_cutout(base, e, W, H):
+    """Arka planı silinmiş (şeffaf PNG) kişi/nesne: photo, x (merkez), y (alt kenar), w (genişlik oranı)."""
+    im = Image.open(ROOT / e["photo"] if not Path(e["photo"]).is_absolute() else e["photo"]).convert("RGBA")
+    bb = im.getbbox()
+    if bb:
+        im = im.crop(bb)
+    w = int(e.get("w", 0.6) * W)
+    h = int(im.height * w / im.width)
+    im = im.resize((w, h), Image.LANCZOS)
+    if e.get("grade"):
+        a = im.getchannel("A")
+        im = grade(im, e["grade"]); im.putalpha(a)
+    x0 = int(e.get("x", 0.5) * W - w / 2)
+    y0 = int(e.get("y", 1.0) * H - h)
+    layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    layer.alpha_composite(im, (x0, max(y0, -h), ) if y0 >= 0 else (x0, 0), (0, -y0 if y0 < 0 else 0))
+    if e.get("outline"):
+        a = layer.getchannel("A").filter(ImageFilter.MaxFilter(int(W * e["outline"]) | 1))
+        ol = Image.new("RGBA", base.size, rgba(e.get("outline_color", "white")))
+        ol.putalpha(a)
+        base.alpha_composite(ol)
+    shadowed(base, layer, W * 0.01, e.get("shadow", 90))
+
+
 ELEMENTS = {
     "caption": el_caption, "script": el_script, "label": el_label,
     "clock": el_clock, "star": el_star, "pill": el_pill, "emoji": el_emoji,
     "title": el_title, "hand": el_hand, "doodle": el_doodle,
     "tag": el_tag, "search": el_search, "folder": el_folder,
-    "crayon": el_crayon, "bubble": el_bubble, "gold": el_gold,
+    "crayon": el_crayon, "bubble": el_bubble, "gold": el_gold, "cutout": el_cutout,
 }
 
 
