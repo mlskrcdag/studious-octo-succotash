@@ -1,0 +1,109 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/c13_bowl.jpg",
+  "photos/c13_cinnamon.jpg"
+ ],
+ "focus": [
+  [
+   0.45,
+   0.5
+  ],
+  [
+   0.55,
+   0.45
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "pill",
+   "text": "Bilkent Line",
+   "bg": "butter",
+   "x": 0.5,
+   "y": 0.5,
+   "size": 0.04
+  },
+  {
+   "type": "gold",
+   "x": 0.1,
+   "y": 0.5,
+   "size": 0.14,
+   "rotate": -8
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.5,
+   "size": 0.14,
+   "rotate": 10
+  },
+  {
+   "type": "caption",
+   "text": "somonlu bowl'u en sevdiğim",
+   "font": "calibri_bold",
+   "x": 0.5,
+   "y": 0.08,
+   "width": 0.7,
+   "size": 0.038,
+   "shadow": 230
+  },
+  {
+   "type": "caption",
+   "text": "ve cinnamon roll, yum yum",
+   "font": "calibri_bold",
+   "x": 0.5,
+   "y": 0.93,
+   "width": 0.7,
+   "size": 0.038,
+   "shadow": 230
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.2,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.1,
+   "y": 0.3,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.75,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.1,
+   "y": 0.8,
+   "size": 0.055
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.85,
+   "y": 0.38,
+   "size": 0.02
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.15,
+   "y": 0.62,
+   "size": 0.018
+  }
+ ]
+}
