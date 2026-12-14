@@ -1,14 +1,14 @@
 {
  "layout": "stack3",
  "photos": [
-  "photos/c14_asansor_toro.jpg",
+  "photos/c14_asansor_toro_1.jpg",
   "photos/c14_toro_kirag.jpg",
   "photos/c14_eksi2.jpg"
  ],
  "focus": [
   [
    0.5,
-   0.68
+   0.62
   ],
   [
    0.5,
