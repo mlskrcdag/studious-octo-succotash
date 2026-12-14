@@ -1,0 +1,85 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/c14_nespresso.jpg",
+  "photos/c14_frozen.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.45
+  ],
+  [
+   0.5,
+   0.4
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "08:30",
+   "x": 0.5,
+   "y": 0.07,
+   "size": 0.05
+  },
+  {
+   "type": "bubble",
+   "text": "günün ilk kahvesini alıp çalışmaya başlıyoruz",
+   "badge": "☕️",
+   "x": 0.5,
+   "y": 0.5,
+   "size": 0.036,
+   "tail": "left"
+  },
+  {
+   "type": "gold",
+   "x": 0.08,
+   "y": 0.42,
+   "size": 0.13,
+   "rotate": -8
+  },
+  {
+   "type": "gold",
+   "x": 0.92,
+   "y": 0.58,
+   "size": 0.13,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.9,
+   "y": 0.25,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.1,
+   "y": 0.3,
+   "size": 0.06
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.85,
+   "y": 0.7,
+   "size": 0.019
+  },
+  {
+   "type": "bubble",
+   "text": "arkadaşlarım frozen defterini bana uygun gördüler",
+   "badge": "❄️",
+   "x": 0.5,
+   "y": 0.93,
+   "size": 0.032,
+   "tail": "right"
+  }
+ ]
+}

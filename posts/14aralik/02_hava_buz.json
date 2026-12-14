@@ -1,0 +1,103 @@
+{
+ "layout": "stack3",
+ "photos": [
+  "photos/c14_asansor_toro.jpg",
+  "photos/c14_toro_kirag.jpg",
+  "photos/c14_eksi2.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.55
+  ],
+  [
+   0.55,
+   0.55
+  ],
+  [
+   0.4,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "07:45",
+   "x": 0.5,
+   "y": 0.05,
+   "size": 0.05
+  },
+  {
+   "type": "bubble",
+   "text": "hava buzzz",
+   "badge": "🥶",
+   "x": 0.5,
+   "y": 0.36,
+   "size": 0.042,
+   "tail": "left"
+  },
+  {
+   "type": "caption",
+   "text": "zorla dışarı çıkarıldık",
+   "font": "round_bold",
+   "x": 0.5,
+   "y": 0.715,
+   "width": 0.6,
+   "size": 0.035,
+   "shadow": 230
+  },
+  {
+   "type": "gold",
+   "x": 0.1,
+   "y": 0.36,
+   "size": 0.13,
+   "rotate": -8
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.68,
+   "size": 0.13,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.06,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.1,
+   "y": 0.5,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.88,
+   "y": 0.95,
+   "size": 0.06
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.12,
+   "y": 0.2,
+   "size": 0.019
+  }
+ ],
+ "splits": [
+  0.36,
+  0.32,
+  0.32
+ ]
+}

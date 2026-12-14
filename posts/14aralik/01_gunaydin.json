@@ -1,0 +1,88 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c14_toro_yatak.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "07:30",
+   "x": 0.5,
+   "y": 0.1,
+   "size": 0.05
+  },
+  {
+   "type": "bubble",
+   "text": "günaydın",
+   "badge": "☀️",
+   "x": 0.5,
+   "y": 0.19,
+   "size": 0.042,
+   "tail": "left"
+  },
+  {
+   "type": "caption",
+   "text": "evde bir gün geçireceğiz diye biraz geç kalktık",
+   "font": "round_bold",
+   "x": 0.5,
+   "y": 0.28,
+   "width": 0.56,
+   "size": 0.035,
+   "shadow": 170
+  },
+  {
+   "type": "gold",
+   "x": 0.88,
+   "y": 0.12,
+   "size": 0.13,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.1,
+   "y": 0.1,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.9,
+   "y": 0.6,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.12,
+   "y": 0.9,
+   "size": 0.06
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.2,
+   "y": 0.36,
+   "size": 0.019
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.85,
+   "y": 0.32,
+   "size": 0.019
+  }
+ ]
+}
