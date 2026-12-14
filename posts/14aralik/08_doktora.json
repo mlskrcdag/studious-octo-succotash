@@ -1,0 +1,82 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c14_kitap.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "20:00",
+   "x": 0.24,
+   "y": 0.7,
+   "size": 0.05,
+   "style": "solid",
+   "bg_alpha": 235
+  },
+  {
+   "type": "bubble",
+   "text": "ama doktora mesaisi kapanmadı",
+   "badge": "📖",
+   "x": 0.4,
+   "y": 0.79,
+   "size": 0.038,
+   "tail": "left"
+  },
+  {
+   "type": "bubble",
+   "text": "iyi gecelerrr",
+   "badge": "💤",
+   "x": 0.3,
+   "y": 0.88,
+   "size": 0.042,
+   "tail": "left"
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.88,
+   "size": 0.12,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.88,
+   "y": 0.55,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.9,
+   "y": 0.06,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.6,
+   "y": 0.97,
+   "size": 0.06
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.9,
+   "y": 0.45,
+   "size": 0.019
+  }
+ ]
+}
