@@ -1,0 +1,125 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c14_asansor_toro.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "title",
+   "text": "benimle\nbir gün",
+   "font": "round_bold",
+   "color": "butter",
+   "x": 0.5,
+   "y": 0.13,
+   "size": 0.17,
+   "line_height": 0.95,
+   "shadow": 120
+  },
+  {
+   "type": "label",
+   "text": "08:30–17:30 çalışanı,",
+   "font": "round_bold",
+   "color": "butter",
+   "x": 0.5,
+   "y": 0.29,
+   "size": 0.042,
+   "align": "center",
+   "shadow": 200
+  },
+  {
+   "type": "label",
+   "text": "doktora öğrencisi",
+   "font": "round_bold",
+   "color": "butter",
+   "x": 0.5,
+   "y": 0.33,
+   "size": 0.042,
+   "align": "center",
+   "shadow": 200
+  },
+  {
+   "type": "label",
+   "text": "ve min seviye content creator",
+   "font": "round_bold",
+   "color": "butter",
+   "x": 0.5,
+   "y": 0.37,
+   "size": 0.042,
+   "align": "center",
+   "shadow": 200
+  },
+  {
+   "type": "label",
+   "text": "gibi bir şey",
+   "font": "serif_italic",
+   "color": "white",
+   "x": 0.5,
+   "y": 0.415,
+   "size": 0.055,
+   "align": "center",
+   "shadow": 255
+  },
+  {
+   "type": "pill",
+   "text": "14 Aralık",
+   "bg": "butter",
+   "x": 0.82,
+   "y": 0.94,
+   "size": 0.036
+  },
+  {
+   "type": "gold",
+   "x": 0.1,
+   "y": 0.05,
+   "size": 0.12,
+   "rotate": -10
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.45,
+   "size": 0.14,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.06,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.88,
+   "y": 0.62,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.1,
+   "y": 0.42,
+   "size": 0.06
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.15,
+   "y": 0.3,
+   "size": 0.02
+  }
+ ]
+}
