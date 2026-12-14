@@ -1,124 +1,91 @@
 {
  "layout": "full",
  "photos": [
-  "photos/c14_asansor_toro.jpg"
+  "photos/c14_eksi2.jpg"
  ],
  "focus": [
   [
    0.5,
-   0.5
+   1.0
   ]
  ],
  "grade": {
-  "brightness": 1.04,
-  "warmth": 4,
+  "brightness": 1.03,
+  "warmth": 2,
   "fade": 5,
   "contrast": 1.04
  },
  "elements": [
   {
    "type": "title",
-   "text": "benimle\nbir gün",
+   "text": "benimle bir gün",
    "font": "round_bold",
    "color": "butter",
    "x": 0.5,
-   "y": 0.13,
-   "size": 0.17,
-   "line_height": 0.95,
-   "shadow": 120
+   "y": 0.065,
+   "size": 0.1,
+   "shadow": 110
   },
   {
-   "type": "label",
-   "text": "08:30–17:30 çalışanı,",
+   "type": "caption",
+   "text": "(08:30–17:30 çalışanı, doktora öğrencisi ve min seviye content creator)",
    "font": "round_bold",
-   "color": "butter",
    "x": 0.5,
-   "y": 0.29,
-   "size": 0.042,
-   "align": "center",
-   "shadow": 200
+   "y": 0.15,
+   "width": 0.72,
+   "size": 0.03,
+   "shadow": 150
   },
   {
-   "type": "label",
-   "text": "doktora öğrencisi",
-   "font": "round_bold",
-   "color": "butter",
-   "x": 0.5,
-   "y": 0.33,
-   "size": 0.042,
-   "align": "center",
-   "shadow": 200
-  },
-  {
-   "type": "label",
-   "text": "ve min seviye content creator",
-   "font": "round_bold",
-   "color": "butter",
-   "x": 0.5,
-   "y": 0.37,
-   "size": 0.042,
-   "align": "center",
-   "shadow": 200
-  },
-  {
-   "type": "label",
-   "text": "gibi bir şey",
-   "font": "serif_italic",
-   "color": "white",
-   "x": 0.5,
-   "y": 0.415,
-   "size": 0.055,
-   "align": "center",
-   "shadow": 255
+   "type": "cutout",
+   "photo": "photos/c14_ben_toro_kesik.png",
+   "x": 0.55,
+   "y": 1.0,
+   "w": 0.82,
+   "outline": 0.008,
+   "shadow": 110
   },
   {
    "type": "pill",
    "text": "14 Aralık",
    "bg": "butter",
-   "x": 0.82,
+   "x": 0.15,
    "y": 0.94,
-   "size": 0.036
+   "size": 0.034
   },
   {
    "type": "gold",
    "x": 0.1,
-   "y": 0.05,
+   "y": 0.27,
    "size": 0.12,
    "rotate": -10
   },
   {
    "type": "gold",
    "x": 0.9,
-   "y": 0.45,
-   "size": 0.14,
+   "y": 0.5,
+   "size": 0.13,
    "rotate": 10
   },
   {
    "type": "crayon",
    "shape": "star",
    "x": 0.9,
-   "y": 0.06,
+   "y": 0.25,
    "size": 0.06
   },
   {
    "type": "crayon",
    "shape": "heart",
-   "x": 0.88,
-   "y": 0.62,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
    "x": 0.1,
-   "y": 0.42,
+   "y": 0.55,
    "size": 0.06
   },
   {
    "type": "star",
    "style": "white",
-   "x": 0.15,
-   "y": 0.3,
+   "x": 0.93,
+   "y": 0.2,
    "size": 0.02
   }
  ]
