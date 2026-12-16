@@ -1,0 +1,122 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/c15_asansor_esarp.jpg",
+  "photos/c15_starbucks.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.4
+  ],
+  [
+   0.5,
+   0.62
+  ]
+ ],
+ "grade": {
+  "brightness": 1.12,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "08:00",
+   "x": 0.5,
+   "y": 0.05,
+   "size": 0.05,
+   "style": "solid",
+   "bg_alpha": 235
+  },
+  {
+   "type": "caption",
+   "text": "ofise varış",
+   "font": "round_bold",
+   "x": 0.5,
+   "y": 0.105,
+   "width": 0.7,
+   "size": 0.04,
+   "color": "white",
+   "shadow": 200
+  },
+  {
+   "type": "clock",
+   "time": "09:00",
+   "x": 0.5,
+   "y": 0.51,
+   "size": 0.05,
+   "style": "solid",
+   "bg_alpha": 235
+  },
+  {
+   "type": "caption",
+   "text": "ev kahvem bitti ama bana yetmedi",
+   "font": "round_bold",
+   "x": 0.62,
+   "y": 0.9,
+   "width": 0.5,
+   "size": 0.036,
+   "color": "white",
+   "shadow": 220
+  },
+  {
+   "type": "gold",
+   "x": 0.07,
+   "y": 0.45,
+   "size": 0.12,
+   "rotate": -8
+  },
+  {
+   "type": "gold",
+   "x": 0.93,
+   "y": 0.45,
+   "size": 0.12,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.2,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.9,
+   "y": 0.38,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.75,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.1,
+   "y": 0.7,
+   "size": 0.06
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.12,
+   "y": 0.1,
+   "size": 0.019
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.85,
+   "y": 0.62,
+   "size": 0.019
+  }
+ ],
+ "split": 0.45
+}

@@ -17,6 +17,15 @@
  },
  "elements": [
   {
+   "type": "clock",
+   "time": "12:30",
+   "x": 0.5,
+   "y": 0.27,
+   "size": 0.05,
+   "style": "solid",
+   "bg_alpha": 235
+  },
+  {
    "type": "bubble",
    "text": "ödevlerim yetişmiyor",
    "badge": "📚",
