@@ -1,0 +1,97 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c15_asansor_esarp.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.12,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "title",
+   "text": "benimle bir gün",
+   "font": "round_bold",
+   "color": "butter",
+   "x": 0.5,
+   "y": 0.075,
+   "size": 0.105,
+   "shadow": 110
+  },
+  {
+   "type": "caption",
+   "text": "(beyaz yaka, doktora öğrencisi ve min seviye content creator)",
+   "font": "round_bold",
+   "x": 0.5,
+   "y": 0.16,
+   "width": 0.72,
+   "size": 0.03,
+   "shadow": 150
+  },
+  {
+   "type": "pill",
+   "text": "15 Aralık",
+   "bg": "butter",
+   "x": 0.84,
+   "y": 0.94,
+   "size": 0.036
+  },
+  {
+   "type": "gold",
+   "x": 0.1,
+   "y": 0.25,
+   "size": 0.12,
+   "rotate": -10
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.55,
+   "size": 0.13,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.25,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.1,
+   "y": 0.6,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.88,
+   "y": 0.82,
+   "size": 0.06
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.08,
+   "y": 0.2,
+   "size": 0.019
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.85,
+   "y": 0.4,
+   "size": 0.019
+  }
+ ]
+}

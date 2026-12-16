@@ -19,3 +19,5 @@ Kalite: çıktılar 1440×1920 + keskinleştirme; grade'de fade ≈5 (fazlası g
 Stil D (13 Aralık, STYLE_GUIDE §13): tereyağı sarısı dev başlık, badge'li mesaj balonu, altın yıldız (`gold`), sarı pin, tireli liste, italik serif not. Kullanıcının en yeni beğendiği set — yeni postlarda bunu temel al.
 
 Caption fontu (13 Aralık, güncel): beyaz yazılar `font: round_bold` (Poppins SemiBold), size ≈0.035, shadow 150. (Calibri bold denendi, beğenilmedi.)
+
+Kullanıcı dili: "ok çık" = fotoğraftaki nesneden ok işareti (doodle arrow) + el yazısı etiket ekle. Kapakta "(beyaz yaka, doktora öğrencisi ve min seviye content creator)" parantez yazısı kalıcı (15 Aralık ofis günü için de istendi). Açık/beyaz zeminde el yazısı ve ok koyu (#3A3A3A, shadow 0).

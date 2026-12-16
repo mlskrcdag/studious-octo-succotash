@@ -1,0 +1,96 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c15_kahve_gece.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "21:30",
+   "x": 0.5,
+   "y": 0.05,
+   "size": 0.05,
+   "style": "solid",
+   "bg_alpha": 235
+  },
+  {
+   "type": "bubble",
+   "text": "eve geldim, biraz daha ödev yapalım",
+   "badge": "📚",
+   "x": 0.4,
+   "y": 0.35,
+   "size": 0.036,
+   "tail": "left"
+  },
+  {
+   "type": "bubble",
+   "text": "ödev kahvesi, iyi gecelerrr",
+   "badge": "🌙",
+   "x": 0.4,
+   "y": 0.42,
+   "size": 0.036,
+   "tail": "left"
+  },
+  {
+   "type": "gold",
+   "x": 0.08,
+   "y": 0.55,
+   "size": 0.12,
+   "rotate": -8
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.75,
+   "size": 0.12,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.1,
+   "y": 0.1,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.5,
+   "y": 0.28,
+   "size": 0.05
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.92,
+   "y": 0.45,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.88,
+   "y": 0.95,
+   "size": 0.06
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.25,
+   "y": 0.2,
+   "size": 0.019
+  }
+ ]
+}

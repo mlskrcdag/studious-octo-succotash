@@ -1,0 +1,100 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c15_yulaf.jpg"
+ ],
+ "focus": [
+  [
+   0.3,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "bubble",
+   "text": "ödevlerim yetişmiyor",
+   "badge": "📚",
+   "x": 0.5,
+   "y": 0.07,
+   "size": 0.04,
+   "tail": "left"
+  },
+  {
+   "type": "bubble",
+   "text": "bi yandan yulaf yerken, bi yandan okumalarımı yapıyorum",
+   "badge": "📖",
+   "x": 0.5,
+   "y": 0.13,
+   "size": 0.03,
+   "tail": "left"
+  },
+  {
+   "type": "hand",
+   "text": "3 yk yulaf +\n3 yk moms granola",
+   "x": 0.78,
+   "y": 0.72,
+   "size": 0.06,
+   "rotate": 0,
+   "shadow": 0,
+   "color": "#3A3A3A"
+  },
+  {
+   "type": "doodle",
+   "shape": "arrow",
+   "x": 0.62,
+   "y": 0.62,
+   "size": 0.12,
+   "rotate": 160,
+   "shadow": 0,
+   "color": "#3A3A3A"
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.3,
+   "size": 0.12,
+   "rotate": 10
+  },
+  {
+   "type": "gold",
+   "x": 0.08,
+   "y": 0.9,
+   "size": 0.12,
+   "rotate": -8
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.5,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.1,
+   "y": 0.25,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.88,
+   "y": 0.93,
+   "size": 0.06
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.6,
+   "y": 0.22,
+   "size": 0.019
+  }
+ ]
+}
