@@ -26,15 +26,6 @@
    "tail": "left"
   },
   {
-   "type": "bubble",
-   "text": "bi yandan yulaf yerken, bi yandan okumalarımı yapıyorum",
-   "badge": "📖",
-   "x": 0.5,
-   "y": 0.13,
-   "size": 0.03,
-   "tail": "left"
-  },
-  {
    "type": "hand",
    "text": "3 yk yulaf +\n3 yk moms granola",
    "x": 0.78,
@@ -95,6 +86,17 @@
    "x": 0.6,
    "y": 0.22,
    "size": 0.019
+  },
+  {
+   "type": "caption",
+   "text": "bi yandan yulaf yerken, bi yandan okumalarımı yapıyorum",
+   "font": "round_bold",
+   "x": 0.5,
+   "y": 0.14,
+   "width": 0.82,
+   "size": 0.036,
+   "color": "#3A3A3A",
+   "shadow": 0
   }
  ]
 }

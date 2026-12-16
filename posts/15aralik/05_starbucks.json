@@ -26,15 +26,6 @@
    "bg_alpha": 235
   },
   {
-   "type": "bubble",
-   "text": "ev kahvem bitti ama bana yetmedi",
-   "badge": "☕️",
-   "x": 0.5,
-   "y": 0.935,
-   "size": 0.036,
-   "tail": "left"
-  },
-  {
    "type": "gold",
    "x": 0.1,
    "y": 0.45,
@@ -75,6 +66,18 @@
    "x": 0.15,
    "y": 0.08,
    "size": 0.019
+  },
+  {
+   "type": "caption",
+   "text": "ev kahvem bitti ama bana yetmedi",
+   "font": "round_bold",
+   "x": 0.36,
+   "y": 0.94,
+   "width": 0.6,
+   "size": 0.036,
+   "color": "#3A3A3A",
+   "shadow": 0,
+   "align": "left"
   }
  ]
 }

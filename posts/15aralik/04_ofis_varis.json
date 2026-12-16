@@ -24,15 +24,6 @@
    "size": 0.05
   },
   {
-   "type": "bubble",
-   "text": "ofise varış",
-   "badge": "🏢",
-   "x": 0.5,
-   "y": 0.14,
-   "size": 0.04,
-   "tail": "left"
-  },
-  {
    "type": "gold",
    "x": 0.1,
    "y": 0.12,
@@ -80,6 +71,17 @@
    "x": 0.8,
    "y": 0.3,
    "size": 0.019
+  },
+  {
+   "type": "caption",
+   "text": "ofise varış",
+   "font": "round_bold",
+   "x": 0.5,
+   "y": 0.14,
+   "width": 0.7,
+   "size": 0.042,
+   "color": "white",
+   "shadow": 200
   }
  ]
 }
