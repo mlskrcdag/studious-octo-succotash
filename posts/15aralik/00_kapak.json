@@ -1,7 +1,7 @@
 {
  "layout": "full",
  "photos": [
-  "photos/c15_asansor_esarp.jpg"
+  "photos/c15_starbucks_masa.jpg"
  ],
  "focus": [
   [
@@ -9,89 +9,126 @@
    0.5
   ]
  ],
+ "crop": [
+  [
+   0,
+   0.14,
+   0.66,
+   0.8
+  ]
+ ],
  "grade": {
-  "brightness": 1.12,
+  "brightness": 0.9,
   "warmth": 4,
   "fade": 5,
-  "contrast": 1.04
+  "contrast": 1.08
  },
  "elements": [
   {
+   "type": "shade",
+   "from": "top",
+   "height": 0.6,
+   "alpha": 150
+  },
+  {
+   "type": "cutout",
+   "photo": "photos/c15_ben_kesik2.png",
+   "x": 0.5,
+   "y": 1.0,
+   "w": 0.98,
+   "outline": 0.006,
+   "shadow": 120
+  },
+  {
+   "type": "label",
+   "text": "ofis günü",
+   "font": "round_bold",
+   "color": "white",
+   "x": 0.5,
+   "y": 0.035,
+   "size": 0.032,
+   "align": "center",
+   "shadow": 150
+  },
+  {
    "type": "title",
-   "text": "benimle bir gün",
+   "text": "benimle\nbir\ngün",
    "font": "round_bold",
    "color": "butter",
    "x": 0.5,
-   "y": 0.075,
-   "size": 0.105,
-   "shadow": 110
+   "y": 0.18,
+   "size": 0.148,
+   "line_height": 0.9,
+   "shadow": 130
   },
   {
    "type": "caption",
    "text": "(beyaz yaka, doktora öğrencisi ve min seviye content creator)",
    "font": "round_bold",
    "x": 0.5,
-   "y": 0.16,
+   "y": 0.385,
    "width": 0.72,
    "size": 0.03,
-   "shadow": 150
+   "shadow": 170
   },
   {
    "type": "pill",
    "text": "15 Aralık",
    "bg": "butter",
    "x": 0.84,
-   "y": 0.94,
+   "y": 0.95,
    "size": 0.036
   },
   {
-   "type": "gold",
-   "x": 0.1,
-   "y": 0.25,
-   "size": 0.12,
+   "type": "star",
+   "style": "gingham",
+   "x": 0.86,
+   "y": 0.12,
+   "size": 0.06,
+   "rotate": 12
+  },
+  {
+   "type": "star",
+   "style": "scribble",
+   "x": 0.12,
+   "y": 0.33,
+   "size": 0.052,
    "rotate": -10
   },
   {
    "type": "gold",
    "x": 0.9,
-   "y": 0.55,
-   "size": 0.13,
+   "y": 0.5,
+   "size": 0.12,
    "rotate": 10
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.9,
-   "y": 0.25,
-   "size": 0.06
   },
   {
    "type": "crayon",
    "shape": "heart",
    "x": 0.1,
-   "y": 0.6,
+   "y": 0.62,
    "size": 0.06
   },
   {
    "type": "crayon",
    "shape": "star",
-   "x": 0.88,
-   "y": 0.82,
+   "x": 0.9,
+   "y": 0.75,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.1,
+   "y": 0.85,
    "size": 0.06
   },
   {
    "type": "star",
    "style": "white",
-   "x": 0.08,
-   "y": 0.2,
-   "size": 0.019
-  },
-  {
-   "type": "star",
-   "style": "white",
-   "x": 0.85,
-   "y": 0.4,
-   "size": 0.019
+   "x": 0.2,
+   "y": 0.1,
+   "size": 0.02
   }
  ]
 }

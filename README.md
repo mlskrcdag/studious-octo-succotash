@@ -31,6 +31,7 @@ Fotoğraflarını referans "day in my life" stiline göre düzenleyen küçük a
   - `emoji` — tek emoji sticker: `text`, `size`, `rotate`
   - `bubble` — iMessage mesaj balonu (`text`, `top` emojiler, `badge` köşe emojisi, `tail`)
   - `gold` — altın varak yıldız sticker (`size`, `rotate`)
+  - `shade` — üstten/alttan koyu gradyan (`from`, `height`, `alpha`); `star` + `style: gingham | scribble` sticker yıldızlar
   - `cutout` — arka planı silinmiş PNG kişi (`photo`, `x`, `y` alt kenar, `w`, `outline`); PNG rembg `isnet-general-use` ile üretilir
 - `layout: top_row` — üstte büyük foto, altta yan yana N küçük foto (`split`)
   - `crayon` — krem mum boya çizim: `shape: star | bow | heart`

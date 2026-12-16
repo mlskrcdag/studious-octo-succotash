@@ -394,6 +394,37 @@ def el_star(base, e, W, H):
     layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     pts = _star_points(cx, cy, r, rot)
+    if style in ("gingham", "scribble"):
+        from PIL import ImageChops
+        import random
+        mask = Image.new("L", base.size, 0)
+        ImageDraw.Draw(mask).polygon(_star_points(cx, cy, r, rot, 0.52), fill=255)
+        mask = mask.filter(ImageFilter.GaussianBlur(r * 0.03)).point(lambda v: 255 if v > 110 else 0)
+        art = Image.new("RGBA", base.size, (0, 0, 0, 0))
+        ad = ImageDraw.Draw(art)
+        if style == "gingham":
+            ad.rectangle([cx - r, cy - r, cx + r, cy + r], fill=(252, 232, 240, 255))
+            step = r * 0.32
+            x = cx - r
+            while x < cx + r:
+                ad.rectangle([x, cy - r, x + step / 2, cy + r], fill=(238, 160, 195, 140)); x += step
+            y = cy - r
+            while y < cy + r:
+                ad.rectangle([cx - r, y, cx + r, y + step / 2], fill=(238, 160, 195, 140)); y += step
+        else:
+            ad.rectangle([cx - r, cy - r, cx + r, cy + r], fill=(214, 218, 250, 255))
+            rnd = random.Random(int(cx + cy))
+            for _ in range(34):
+                a1 = rnd.uniform(0, 6.28); a2 = a1 + rnd.uniform(1.2, 2.2)
+                ad.line([(cx + r * 0.95 * math.cos(a1), cy + r * 0.95 * math.sin(a1)),
+                         (cx + r * 0.95 * math.cos(a2), cy + r * 0.95 * math.sin(a2))],
+                        fill=(70, 80, 215, 200), width=max(2, int(r * 0.05)))
+        art.putalpha(ImageChops.multiply(art.getchannel("A"), mask))
+        outline = mask.filter(ImageFilter.MaxFilter(int(r * 0.14) | 1))
+        white = Image.new("RGBA", base.size, (255, 255, 255, 255)); white.putalpha(outline)
+        layer.alpha_composite(white); layer.alpha_composite(art)
+        shadowed(base, layer, r * 0.1, e.get("shadow", 80))
+        return
     if style == "twinkle":
         # 4 köşeli parıltı yıldızı + yumuşak ışıma
         pts = []
@@ -824,12 +855,25 @@ def el_cutout(base, e, W, H):
     shadowed(base, layer, W * 0.01, e.get("shadow", 90))
 
 
+def el_shade(base, e, W, H):
+    """Üstten/alttan yumuşak koyu gradyan (başlık okunurluğu için): from top|bottom, height, alpha."""
+    h = int(e.get("height", 0.5) * H)
+    a = e.get("alpha", 140)
+    grad = Image.linear_gradient("L").resize((W, h))
+    top = e.get("from", "top") == "top"
+    mask = grad.point(lambda v: int(a * (255 - v) / 255)) if top else grad.point(lambda v: int(a * v / 255))
+    sh = Image.new("RGBA", (W, h), (0, 0, 0, 255)); sh.putalpha(mask)
+    layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    layer.alpha_composite(sh, (0, 0 if top else H - h))
+    base.alpha_composite(layer)
+
+
 ELEMENTS = {
     "caption": el_caption, "script": el_script, "label": el_label,
     "clock": el_clock, "star": el_star, "pill": el_pill, "emoji": el_emoji,
     "title": el_title, "hand": el_hand, "doodle": el_doodle,
     "tag": el_tag, "search": el_search, "folder": el_folder,
-    "crayon": el_crayon, "bubble": el_bubble, "gold": el_gold, "cutout": el_cutout,
+    "crayon": el_crayon, "bubble": el_bubble, "gold": el_gold, "cutout": el_cutout, "shade": el_shade,
 }
 
 

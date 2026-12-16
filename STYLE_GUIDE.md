@@ -111,3 +111,9 @@ Düğme sticker'ları kullanıcı tarafından beğenilmedi — kullanma.
 | Tireli liste | Beyaz sade sans, "-reading different genres" gibi alt alta | `caption` + `align: left`, satırlar `\n` |
 | İtalik serif not | Beyaz italik serif cümle ("always struggled with audiobooks...") | `caption` + `font: serif_italic`, size ≈0.055 |
 | Ekran görüntüsü kartı | Podcast/audiobook ekranı köşeleri yuvarlak, çerçevesiz kart olarak | `insets` + `frame: rounded` (polaroid değil) |
+
+## 14. Kesilmiş portre kapak (16 Aralık referansı)
+- Arka plan: ilgili günün bir fotoğrafı (örn. büyük bardak), üstten `shade` gradyanı ile hafif koyulaştırılır.
+- Önde kullanıcı `cutout` (rembg isnet; buket/pürüzlü kısımlar alttan kırpılır, alt kenar tuvalin altına yaslanır).
+- Büyük tereyağı sarısı 3 satır başlık ("benimle / bir / gün"), üstünde küçük beyaz etiket ("ofis günü"), altında parantez yazısı.
+- Sticker yıldızlar: `star` + `style: gingham` (pembe ekose), `style: scribble` (mavi karalama) + altın yıldız.
