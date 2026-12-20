@@ -1,0 +1,52 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c19_baba.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.02,
+  "saturation": 0.95,
+  "warmth": 6,
+  "fade": 5,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 5,
+  "vignette": 0.2
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "08:30",
+   "x": 0.5,
+   "y": 0.38,
+   "size": 0.05
+  },
+  {
+   "type": "caption",
+   "text": "uğurlandık",
+   "font": "tiktok_black",
+   "x": 0.5,
+   "y": 0.46,
+   "width": 0.9,
+   "size": 0.09,
+   "color": "#F6EFC9",
+   "shadow": 180,
+   "line_height": 1.0
+  },
+  {
+   "type": "star",
+   "style": "gingham",
+   "x": 0.86,
+   "y": 0.18,
+   "size": 0.05,
+   "rotate": 14
+  }
+ ]
+}

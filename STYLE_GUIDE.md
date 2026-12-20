@@ -129,3 +129,6 @@ Kapak: arkada manzara, önde kesilmiş portre (ince beyaz çizgi), dev italik se
 ## 17. Pinterest referansları (20 Aralık, 2 görsel)
 - **Gün adı hapı + daktilo yazı:** sol altta gri-şeffaf pill (📍 + "Tuesday") ve altında Courier benzeri daktilo yazı ("study with me at home ⭐") → `pill` (`bg:#6B6B6B`, `alpha:115`, `align:left`) + `caption` `font: typewriter`. İki foto kenar boşluksuz üst üste, sıcak tonlu doğal ışık.
 - **"day in my life" kapağı:** ortada çok kalın, sıkı satır aralıklı krem (#F6EFC9) 3 satır başlık (`tiktok_black`, `line_height ≈ 0.8`), üstte küçük "a little moments", altta köşeli parantezli açıklama "[...]", sadece iki sticker (gingham + mavi karalama yıldız).
+
+## 18. Stil F — kolaj kapak + daktilo (20 Aralık, kullanıcının sevdiği)
+Bkz. CLAUDE.md "Stil F". Referans dosyalar: posts/19aralik_v2/*.json.

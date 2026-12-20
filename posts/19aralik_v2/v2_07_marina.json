@@ -1,0 +1,69 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/c19_tren_gunbatimi.jpg",
+  "photos/c19_marina.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.55
+  ],
+  [
+   0.5,
+   0.55
+  ]
+ ],
+ "grade": {
+  "brightness": 1.02,
+  "saturation": 0.95,
+  "warmth": 6,
+  "fade": 5,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 5,
+  "vignette": 0.2
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "17:00",
+   "x": 0.5,
+   "y": 0.2,
+   "size": 0.05,
+   "color": "#262626"
+  },
+  {
+   "type": "pill",
+   "text": "İzmit Marina",
+   "bg": "#6B6B6B",
+   "alpha": 120,
+   "color": "white",
+   "x": 0.5,
+   "y": 0.5,
+   "size": 0.034
+  },
+  {
+   "type": "caption",
+   "text": "akşam yemeğini marinada bu manzaraya karşı yedik",
+   "font": "typewriter",
+   "x": 0.5,
+   "y": 0.9,
+   "width": 0.86,
+   "size": 0.034,
+   "color": "white",
+   "shadow": 255,
+   "line_height": 1.25
+  }
+ ],
+ "crop": [
+  null,
+  [
+   0,
+   0.1,
+   1,
+   0.86
+  ]
+ ]
+}
