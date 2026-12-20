@@ -49,7 +49,7 @@ FONT_FILES = {
     "sans_medium": "Inter-Medium.otf",      # flip-clock rakamları
     "sans_bold": "Inter-SemiBold.otf",      # stil C: beyaz kalın başlık
     "tiktok_med": "TikTokSans.ttf",
-    "serif_med": "CormorantGaramond-Italic.ttf",  # editorial italik serif (wght 500)
+    "serif_med": "CormorantGaramond.ttf",  # editorial serif, DİK (italik değil; wght 600)
     "tiktok": "TikTokSans.ttf",             # TikTok'un resmi açık kaynak fontu (değişken eksenli)
     "tiktok_bold": "TikTokSans.ttf",
     "tiktok_black": "TikTokSans.ttf",
