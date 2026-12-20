@@ -122,3 +122,6 @@ Düğme sticker'ları kullanıcı tarafından beğenilmedi — kullanma.
 - Araştırma: TikTok'un kendi fontu TikTok Sans açık kaynak (OFL, Google Fonts); 2026 altyazı yazılarında kalın/yarı kalın sans öne çıkıyor, script ve ince ağırlıklar caption için geri planda.
 - Seçim: `tiktok_bold` (wght 700) caption, `tiktok_black` (wght 850) kapak başlığı. Poppins (`round_bold`) alternatif olarak duruyor.
 - Okunaklılık: karışık zeminde `caption` + `box`; açık zeminde koyu yazı.
+
+## 16. Stil E — editorial / Pinterest (20 Aralık)
+Kapak: arkada manzara, önde kesilmiş portre (ince beyaz çizgi), dev italik serif "benimle / bir gün", üstte küçük harf aralıklı künye, sağ altta tarih künyesi. İç slaytlar: glass flip-saat ortada, küçük sade yazı + tek tük italik serif cümle, koyu cam konum hapı, film grain + vinyet, soluk renk.

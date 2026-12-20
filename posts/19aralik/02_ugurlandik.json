@@ -10,85 +10,56 @@
   ]
  ],
  "grade": {
-  "brightness": 1.04,
-  "warmth": 4,
-  "fade": 5,
-  "contrast": 1.04
+  "brightness": 1.0,
+  "saturation": 0.9,
+  "warmth": 3,
+  "fade": 6,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 6,
+  "vignette": 0.22
  },
  "elements": [
   {
    "type": "clock",
    "time": "08:30",
    "x": 0.5,
-   "y": 0.05,
-   "size": 0.05,
-   "style": "solid",
-   "bg_alpha": 235
+   "y": 0.38,
+   "size": 0.05
   },
   {
-   "type": "bubble",
+   "type": "caption",
    "text": "uğurlandık",
-   "badge": "🥹",
+   "font": "serif_med",
    "x": 0.5,
-   "y": 0.125,
-   "size": 0.05,
-   "tail": "left"
+   "y": 0.45,
+   "width": 0.8,
+   "size": 0.085,
+   "color": "#F6F1E4",
+   "shadow": 230,
+   "line_height": 1.05
   },
   {
-   "type": "gold",
-   "x": 0.1,
+   "type": "star",
+   "style": "twinkle",
+   "x": 0.15,
    "y": 0.12,
-   "size": 0.12,
-   "rotate": -10
+   "size": 0.03
   },
   {
-   "type": "gold",
-   "x": 0.9,
-   "y": 0.4,
-   "size": 0.13,
-   "rotate": 10
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.9,
-   "y": 0.12,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "heart",
-   "x": 0.1,
-   "y": 0.5,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
+   "type": "star",
+   "style": "twinkle",
    "x": 0.88,
-   "y": 0.9,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.12,
-   "y": 0.9,
-   "size": 0.055
-  },
-  {
-   "type": "star",
-   "style": "white",
-   "x": 0.25,
    "y": 0.3,
-   "size": 0.019
+   "size": 0.026
   },
   {
    "type": "star",
-   "style": "white",
-   "x": 0.75,
-   "y": 0.25,
-   "size": 0.019
+   "style": "twinkle",
+   "x": 0.8,
+   "y": 0.92,
+   "size": 0.022
   }
  ]
 }

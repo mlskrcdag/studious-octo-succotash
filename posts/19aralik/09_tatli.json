@@ -10,104 +10,71 @@
   ]
  ],
  "grade": {
-  "brightness": 1.12,
-  "warmth": 4,
-  "fade": 5,
-  "contrast": 1.04
+  "brightness": 1.0,
+  "saturation": 0.9,
+  "warmth": 3,
+  "fade": 6,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 6,
+  "vignette": 0.22
  },
  "elements": [
   {
    "type": "clock",
    "time": "19:00",
    "x": 0.5,
-   "y": 0.04,
+   "y": 0.405,
    "size": 0.05,
-   "style": "solid",
-   "bg_alpha": 235
+   "color": "#262626"
   },
   {
    "type": "pill",
-   "text": "Harmoné Dolce",
-   "bg": "butter",
-   "x": 0.78,
-   "y": 0.58,
-   "size": 0.04
+   "text": "HARMONÉ DOLCE",
+   "bg": "#111111",
+   "alpha": 130,
+   "color": "white",
+   "x": 0.79,
+   "y": 0.585,
+   "size": 0.034
   },
   {
    "type": "caption",
    "text": "son tatlılar",
-   "font": "tiktok_bold",
-   "x": 0.78,
-   "y": 0.65,
+   "font": "serif_med",
+   "x": 0.79,
+   "y": 0.66,
    "width": 0.4,
-   "size": 0.038,
-   "color": "#3A3A3A",
+   "size": 0.06,
+   "color": "#262626",
+   "shadow": 0,
+   "line_height": 1.05
+  },
+  {
+   "type": "caption",
+   "text": "olay dondurmasındaymış",
+   "font": "tiktok_med",
+   "x": 0.5,
+   "y": 0.95,
+   "width": 0.8,
+   "size": 0.034,
+   "color": "#262626",
    "shadow": 0
   },
   {
-   "type": "bubble",
-   "text": "olay dondurmasındaymış",
-   "badge": "🍦",
-   "x": 0.5,
-   "y": 0.94,
-   "size": 0.04,
-   "tail": "left"
-  },
-  {
-   "type": "gold",
+   "type": "star",
+   "style": "twinkle",
    "x": 0.07,
-   "y": 0.07,
-   "size": 0.1,
-   "rotate": -10
+   "y": 0.08,
+   "size": 0.026
   },
   {
-   "type": "gold",
+   "type": "star",
+   "style": "twinkle",
    "x": 0.93,
-   "y": 0.8,
-   "size": 0.11,
-   "rotate": 10
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.92,
-   "y": 0.4,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "heart",
-   "x": 0.07,
-   "y": 0.45,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.88,
-   "y": 0.97,
-   "size": 0.05
-  },
-  {
-   "type": "crayon",
-   "shape": "heart",
-   "x": 0.08,
-   "y": 0.97,
-   "size": 0.05
-  },
-  {
-   "type": "star",
-   "style": "white",
-   "x": 0.6,
-   "y": 0.55,
-   "size": 0.019
-  },
-  {
-   "type": "star",
-   "style": "white",
-   "x": 0.25,
-   "y": 0.92,
-   "size": 0.019
+   "y": 0.93,
+   "size": 0.022
   }
  ]
 }

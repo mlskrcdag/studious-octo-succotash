@@ -11,116 +11,85 @@
  ],
  "grade": {
   "brightness": 0.97,
+  "saturation": 0.92,
   "warmth": 4,
-  "fade": 4,
-  "contrast": 1.06
+  "fade": 5,
+  "contrast": 1.08
+ },
+ "film": {
+  "grain": 6,
+  "vignette": 0.3
  },
  "elements": [
   {
    "type": "shade",
    "from": "top",
-   "height": 0.42,
-   "alpha": 120
+   "height": 0.5,
+   "alpha": 125
+  },
+  {
+   "type": "kicker",
+   "text": "düğün için annemle kız kıza izmit'e",
+   "x": 0.5,
+   "y": 0.045,
+   "size": 0.021,
+   "tracking": 0.24
+  },
+  {
+   "type": "caption",
+   "text": "benimle\nbir gün",
+   "font": "serif_med",
+   "x": 0.5,
+   "y": 0.145,
+   "width": 0.95,
+   "size": 0.19,
+   "color": "#F6F1E4",
+   "shadow": 200,
+   "line_height": 0.86
   },
   {
    "type": "cutout",
    "photo": "photos/c19_ben_rotus.png",
    "x": 0.42,
    "y": 1.0,
-   "w": 0.58,
-   "outline": 0.006,
-   "shadow": 130,
+   "w": 0.5,
+   "outline": 0.0015,
+   "outline_color": "#FFFFFF",
+   "shadow": 140,
    "grade": {
-    "brightness": 1.06,
+    "brightness": 1.05,
     "contrast": 1.02
    }
   },
   {
-   "type": "title",
-   "text": "benimle bir gün",
-   "font": "tiktok_black",
-   "color": "butter",
-   "x": 0.5,
-   "y": 0.075,
-   "size": 0.115,
-   "shadow": 130
-  },
-  {
-   "type": "caption",
-   "text": "(düğün için annemle kız kıza İzmit'e)",
-   "font": "tiktok_bold",
-   "x": 0.5,
-   "y": 0.152,
-   "width": 0.8,
-   "size": 0.036,
-   "color": "white",
-   "shadow": 220
-  },
-  {
-   "type": "pill",
-   "text": "19 Aralık",
-   "bg": "butter",
-   "x": 0.84,
-   "y": 0.95,
-   "size": 0.036
+   "type": "kicker",
+   "text": "19 aralık — izmit",
+   "x": 0.93,
+   "y": 0.955,
+   "align": "right",
+   "size": 0.023,
+   "tracking": 0.22
   },
   {
    "type": "star",
-   "style": "gingham",
+   "style": "twinkle",
+   "x": 0.12,
+   "y": 0.38,
+   "size": 0.035
+  },
+  {
+   "type": "star",
+   "style": "twinkle",
    "x": 0.88,
-   "y": 0.3,
-   "size": 0.055,
-   "rotate": 12
+   "y": 0.46,
+   "size": 0.028
   },
   {
    "type": "star",
-   "style": "scribble",
-   "x": 0.1,
-   "y": 0.27,
-   "size": 0.05,
-   "rotate": -10
-  },
-  {
-   "type": "gold",
-   "x": 0.9,
-   "y": 0.55,
-   "size": 0.12,
-   "rotate": 10
-  },
-  {
-   "type": "gold",
-   "x": 0.1,
-   "y": 0.52,
-   "size": 0.11,
-   "rotate": -8
-  },
-  {
-   "type": "crayon",
-   "shape": "heart",
-   "x": 0.88,
-   "y": 0.78,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.1,
-   "y": 0.78,
-   "size": 0.06
-  },
-  {
-   "type": "star",
-   "style": "white",
-   "x": 0.22,
-   "y": 0.2,
-   "size": 0.019
-  },
-  {
-   "type": "star",
-   "style": "white",
-   "x": 0.8,
-   "y": 0.22,
-   "size": 0.019
+   "style": "twinkle",
+   "x": 0.82,
+   "y": 0.68,
+   "size": 0.022
   }
  ]
 }

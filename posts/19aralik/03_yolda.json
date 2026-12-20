@@ -15,96 +15,61 @@
   ]
  ],
  "grade": {
-  "brightness": 1.04,
-  "warmth": 4,
-  "fade": 5,
-  "contrast": 1.04
+  "brightness": 1.0,
+  "saturation": 0.9,
+  "warmth": 3,
+  "fade": 6,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 6,
+  "vignette": 0.22
  },
  "elements": [
   {
    "type": "clock",
    "time": "09:30",
    "x": 0.5,
-   "y": 0.05,
+   "y": 0.2,
    "size": 0.05,
-   "style": "solid",
-   "bg_alpha": 235
+   "color": "#262626"
   },
   {
    "type": "caption",
    "text": "yoldayız",
-   "font": "tiktok_bold",
-   "x": 0.3,
-   "y": 0.115,
+   "font": "serif_med",
+   "x": 0.2,
+   "y": 0.11,
    "width": 0.5,
-   "size": 0.044,
-   "color": "#3A3A3A",
-   "shadow": 0
+   "size": 0.085,
+   "color": "#262626",
+   "shadow": 0,
+   "line_height": 1.05
   },
   {
-   "type": "bubble",
+   "type": "caption",
    "text": "atatürk dizisine başladım",
-   "badge": "📺",
+   "font": "tiktok_med",
    "x": 0.5,
    "y": 0.58,
-   "size": 0.04,
-   "tail": "left"
-  },
-  {
-   "type": "gold",
-   "x": 0.07,
-   "y": 0.5,
-   "size": 0.12,
-   "rotate": -8
-  },
-  {
-   "type": "gold",
-   "x": 0.93,
-   "y": 0.5,
-   "size": 0.12,
-   "rotate": 10
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.9,
-   "y": 0.2,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "heart",
-   "x": 0.9,
-   "y": 0.33,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.1,
-   "y": 0.9,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "heart",
-   "x": 0.9,
-   "y": 0.93,
-   "size": 0.055
+   "width": 0.8,
+   "size": 0.036,
+   "color": "white",
+   "shadow": 170
   },
   {
    "type": "star",
-   "style": "white",
+   "style": "twinkle",
    "x": 0.15,
-   "y": 0.3,
-   "size": 0.019
+   "y": 0.4,
+   "size": 0.03
   },
   {
    "type": "star",
-   "style": "white",
-   "x": 0.8,
+   "style": "twinkle",
+   "x": 0.88,
    "y": 0.75,
-   "size": 0.019
+   "size": 0.026
   }
  ]
 }

@@ -15,120 +15,87 @@
   ]
  ],
  "grade": {
-  "brightness": 1.12,
-  "warmth": 4,
-  "fade": 5,
-  "contrast": 1.04
+  "brightness": 1.0,
+  "saturation": 0.9,
+  "warmth": 3,
+  "fade": 6,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 6,
+  "vignette": 0.22
  },
  "elements": [
+  {
+   "type": "shade",
+   "from": "bottom",
+   "height": 0.4,
+   "alpha": 135
+  },
   {
    "type": "clock",
    "time": "06:30",
    "x": 0.5,
-   "y": 0.045,
+   "y": 0.2,
    "size": 0.05,
-   "style": "solid",
-   "bg_alpha": 235
+   "color": "#262626"
   },
   {
    "type": "caption",
    "text": "yol öncesi hazırlık",
-   "font": "tiktok_bold",
+   "font": "tiktok_med",
    "x": 0.5,
-   "y": 0.115,
+   "y": 0.265,
    "width": 0.7,
-   "size": 0.04,
+   "size": 0.036,
+   "color": "#262626",
+   "shadow": 0,
    "box": "#FFFFFF",
-   "box_alpha": 225,
-   "color": "#2A2A2A",
-   "shadow": 0
+   "box_alpha": 215
   },
   {
    "type": "clock",
    "time": "07:30",
    "x": 0.5,
    "y": 0.6,
-   "size": 0.05,
-   "style": "solid",
-   "bg_alpha": 235
+   "size": 0.05
   },
   {
    "type": "caption",
    "text": "toro'yu gezdirelim",
-   "font": "tiktok_bold",
+   "font": "tiktok_med",
    "x": 0.5,
    "y": 0.66,
    "width": 0.7,
-   "size": 0.04,
-   "box": "#000000",
-   "box_alpha": 140,
-   "shadow": 0,
-   "color": "white"
+   "size": 0.038,
+   "color": "white",
+   "shadow": 170
   },
   {
-   "type": "bubble",
-   "text": "düğünümüz var, annemle kız kıza İzmit'e gidiyoruz",
-   "badge": "💍",
-   "x": 0.5,
-   "y": 0.725,
-   "size": 0.031,
-   "tail": "left"
-  },
-  {
-   "type": "gold",
-   "x": 0.07,
-   "y": 0.56,
-   "size": 0.12,
-   "rotate": -8
-  },
-  {
-   "type": "gold",
-   "x": 0.93,
-   "y": 0.56,
-   "size": 0.12,
-   "rotate": 10
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.9,
-   "y": 0.3,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "heart",
-   "x": 0.1,
-   "y": 0.35,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.9,
-   "y": 0.93,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "heart",
-   "x": 0.1,
-   "y": 0.92,
-   "size": 0.055
+   "type": "caption",
+   "text": "düğünümüz var, annemle kız kıza izmit'e gidiyoruz",
+   "font": "serif_med",
+   "x": 0.27,
+   "y": 0.8,
+   "width": 0.46,
+   "size": 0.042,
+   "color": "#F6F1E4",
+   "shadow": 255,
+   "line_height": 1.05
   },
   {
    "type": "star",
-   "style": "white",
-   "x": 0.15,
-   "y": 0.08,
-   "size": 0.019
+   "style": "twinkle",
+   "x": 0.12,
+   "y": 0.1,
+   "size": 0.03
   },
   {
    "type": "star",
-   "style": "white",
-   "x": 0.85,
-   "y": 0.75,
-   "size": 0.019
+   "style": "twinkle",
+   "x": 0.9,
+   "y": 0.5,
+   "size": 0.025
   }
  ],
  "split": 0.56

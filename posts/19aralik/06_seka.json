@@ -15,84 +15,48 @@
   ]
  ],
  "grade": {
-  "brightness": 1.12,
-  "warmth": 4,
-  "fade": 5,
-  "contrast": 1.04
+  "brightness": 1.0,
+  "saturation": 0.9,
+  "warmth": 3,
+  "fade": 6,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 6,
+  "vignette": 0.22
  },
  "elements": [
   {
    "type": "clock",
    "time": "16:10",
    "x": 0.5,
-   "y": 0.05,
+   "y": 0.2,
    "size": 0.05,
-   "style": "solid",
-   "bg_alpha": 235
+   "color": "#262626"
   },
   {
    "type": "pill",
-   "text": "SEKA Kâğıt Müzesi",
-   "bg": "butter",
+   "text": "SEKA KÂĞIT MÜZESİ",
+   "bg": "#111111",
+   "alpha": 130,
+   "color": "white",
    "x": 0.5,
    "y": 0.5,
-   "size": 0.042
-  },
-  {
-   "type": "gold",
-   "x": 0.07,
-   "y": 0.5,
-   "size": 0.1,
-   "rotate": -8
-  },
-  {
-   "type": "gold",
-   "x": 0.93,
-   "y": 0.5,
-   "size": 0.1,
-   "rotate": 10
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.9,
-   "y": 0.12,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "heart",
-   "x": 0.1,
-   "y": 0.3,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.9,
-   "y": 0.93,
-   "size": 0.06
-  },
-  {
-   "type": "crayon",
-   "shape": "star",
-   "x": 0.1,
-   "y": 0.92,
-   "size": 0.055
+   "size": 0.036
   },
   {
    "type": "star",
-   "style": "white",
-   "x": 0.2,
+   "style": "twinkle",
+   "x": 0.12,
    "y": 0.1,
-   "size": 0.019
+   "size": 0.03
   },
   {
    "type": "star",
-   "style": "white",
-   "x": 0.8,
-   "y": 0.7,
-   "size": 0.019
+   "style": "twinkle",
+   "x": 0.9,
+   "y": 0.8,
+   "size": 0.025
   }
  ]
 }

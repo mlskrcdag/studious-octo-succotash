@@ -48,6 +48,8 @@ FONT_FILES = {
     "sans_light": "Inter-Light.otf",
     "sans_medium": "Inter-Medium.otf",      # flip-clock rakamları
     "sans_bold": "Inter-SemiBold.otf",      # stil C: beyaz kalın başlık
+    "tiktok_med": "TikTokSans.ttf",
+    "serif_med": "CormorantGaramond-Italic.ttf",  # editorial italik serif (wght 500)
     "tiktok": "TikTokSans.ttf",             # TikTok'un resmi açık kaynak fontu (değişken eksenli)
     "tiktok_bold": "TikTokSans.ttf",
     "tiktok_black": "TikTokSans.ttf",
@@ -62,7 +64,7 @@ _font_cache = {}
 
 
 # değişken font eksenleri: [opsz, wdth, wght, slnt]
-FONT_AXES = {"tiktok": [28, 100, 600, 0], "tiktok_bold": [28, 100, 700, 0], "tiktok_black": [36, 100, 850, 0]}
+FONT_AXES = {"tiktok_med": [28, 100, 500, 0], "serif_med": [600], "tiktok": [28, 100, 600, 0], "tiktok_bold": [28, 100, 700, 0], "tiktok_black": [36, 100, 850, 0]}
 
 
 def font(name, size):
@@ -530,6 +532,8 @@ def el_title(base, e, W, H):
     for i, ln in enumerate(lines):
         tw = f.getlength(ln)
         d.text((cx - tw / 2, top + i * lh), ln, font=f, fill=rgba(e.get("color", "pop_pink")))
+    if e.get("rotate"):
+        layer = layer.rotate(e["rotate"], resample=Image.BICUBIC, center=(cx, cy))
     shadowed(base, layer, f.size * 0.04, e.get("shadow", 40))
 
 
@@ -878,12 +882,53 @@ def el_shade(base, e, W, H):
     base.alpha_composite(layer)
 
 
+def tr_upper(t):
+    return t.replace("i", "İ").replace("ı", "I").upper()
+
+
+def el_kicker(base, e, W, H):
+    """Küçük, harf aralıklı BÜYÜK HARF yazı (editorial künye): '19 ARALIK — İZMİT'."""
+    f = font(e.get("font", "tiktok_med"), e.get("size", 0.022) * W)
+    txt = tr_upper(e["text"]) if e.get("upper", True) else e["text"]
+    track = e.get("tracking", 0.22) * f.size
+    widths = [f.getlength(ch) for ch in txt]
+    tw = sum(widths) + track * (len(txt) - 1)
+    x = e.get("x", 0.5) * W
+    align = e.get("align", "center")
+    x0 = x - tw / 2 if align == "center" else (x if align == "left" else x - tw)
+    y0 = e.get("y", 0.05) * H
+    layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    for ch, w in zip(txt, widths):
+        d.text((x0, y0), ch, font=f, fill=rgba(e.get("color", "white")))
+        x0 += w + track
+    shadowed(base, layer, f.size * 0.25, e.get("shadow", 120))
+
+
+def film(base, cfg):
+    """Film dokusu: tane (grain) + yumuşak vinyet."""
+    import numpy as np
+    arr = np.array(base.convert("RGB")).astype(np.float32)
+    H, W = arr.shape[:2]
+    rng = np.random.default_rng(7)
+    g = cfg.get("grain", 6)
+    if g:
+        noise = rng.normal(0, g, (H, W, 1)).astype(np.float32)
+        arr += noise
+    v = cfg.get("vignette", 0.22)
+    if v:
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        r = np.hypot((xx - W / 2) / (W / 2), (yy - H / 2) / (H / 2)) / 1.414
+        arr *= (1 - v * np.clip(r, 0, 1) ** 2.2)[..., None]
+    return Image.fromarray(np.clip(arr, 0, 255).astype("uint8"), "RGB").convert("RGBA")
+
+
 ELEMENTS = {
     "caption": el_caption, "script": el_script, "label": el_label,
     "clock": el_clock, "star": el_star, "pill": el_pill, "emoji": el_emoji,
     "title": el_title, "hand": el_hand, "doodle": el_doodle,
     "tag": el_tag, "search": el_search, "folder": el_folder,
-    "crayon": el_crayon, "bubble": el_bubble, "gold": el_gold, "cutout": el_cutout, "shade": el_shade,
+    "crayon": el_crayon, "bubble": el_bubble, "gold": el_gold, "cutout": el_cutout, "shade": el_shade, "kicker": el_kicker,
 }
 
 
@@ -957,6 +1002,8 @@ def render(spec_path):
     if spec.get("grade"):
         base = grade(base, spec["grade"])
     base = add_insets(base, spec)
+    if spec.get("film"):
+        base = film(base, spec["film"])
     W, H = base.size
     for e in spec.get("elements", []):
         ELEMENTS[e["type"]](base, e, W, H)
