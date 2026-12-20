@@ -84,6 +84,14 @@
    "color": "white",
    "shadow": 230,
    "line_height": 1.25
+  },
+  {
+   "type": "star",
+   "style": "scribble",
+   "x": 0.1,
+   "y": 0.09,
+   "size": 0.048,
+   "rotate": -12
   }
  ],
  "split": 0.56

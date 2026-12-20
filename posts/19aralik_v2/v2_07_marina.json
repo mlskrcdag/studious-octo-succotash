@@ -55,6 +55,14 @@
    "color": "white",
    "shadow": 255,
    "line_height": 1.25
+  },
+  {
+   "type": "star",
+   "style": "gingham",
+   "x": 0.11,
+   "y": 0.7,
+   "size": 0.048,
+   "rotate": 14
   }
  ],
  "crop": [
