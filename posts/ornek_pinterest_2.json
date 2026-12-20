@@ -1,0 +1,94 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c19_marina.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.45
+  ]
+ ],
+ "grade": {
+  "brightness": 0.96,
+  "saturation": 0.95,
+  "warmth": 5,
+  "fade": 5,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 5,
+  "vignette": 0.25
+ },
+ "elements": [
+  {
+   "type": "shade",
+   "from": "top",
+   "height": 0.55,
+   "alpha": 120
+  },
+  {
+   "type": "cutout",
+   "photo": "photos/c19_ben_rotus.png",
+   "x": 0.5,
+   "y": 1.0,
+   "w": 0.4,
+   "outline": 0.0015,
+   "outline_color": "#FFFFFF",
+   "shadow": 140,
+   "grade": {
+    "brightness": 1.05,
+    "contrast": 1.02
+   }
+  },
+  {
+   "type": "caption",
+   "text": "küçük anlar",
+   "font": "tiktok_med",
+   "x": 0.5,
+   "y": 0.028,
+   "width": 0.6,
+   "size": 0.03,
+   "color": "white",
+   "shadow": 150
+  },
+  {
+   "type": "title",
+   "text": "benimle\nbir\ngün",
+   "font": "tiktok_black",
+   "color": "#F6EFC9",
+   "x": 0.5,
+   "y": 0.19,
+   "size": 0.17,
+   "line_height": 0.82,
+   "shadow": 110
+  },
+  {
+   "type": "star",
+   "style": "gingham",
+   "x": 0.78,
+   "y": 0.095,
+   "size": 0.048,
+   "rotate": 14
+  },
+  {
+   "type": "star",
+   "style": "scribble",
+   "x": 0.24,
+   "y": 0.27,
+   "size": 0.048,
+   "rotate": -12
+  },
+  {
+   "type": "caption",
+   "text": "[düğün, müzeler & tatlılar]",
+   "font": "tiktok_med",
+   "x": 0.5,
+   "y": 0.385,
+   "width": 0.8,
+   "size": 0.032,
+   "color": "white",
+   "shadow": 170
+  }
+ ]
+}

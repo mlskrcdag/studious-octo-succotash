@@ -1,0 +1,55 @@
+{
+ "layout": "stack2",
+ "split": 0.5,
+ "photos": [
+  "photos/c14_okuma.jpg",
+  "photos/c14_fincan.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ],
+  [
+   0.45,
+   0.7
+  ]
+ ],
+ "grade": {
+  "brightness": 1.03,
+  "saturation": 0.98,
+  "warmth": 7,
+  "fade": 5,
+  "contrast": 1.06
+ },
+ "film": {
+  "grain": 5,
+  "vignette": 0.15
+ },
+ "elements": [
+  {
+   "type": "pill",
+   "text": "Pazartesi",
+   "bg": "#6B6B6B",
+   "alpha": 115,
+   "color": "white",
+   "x": 0.055,
+   "y": 0.875,
+   "align": "left",
+   "size": 0.036
+  },
+  {
+   "type": "caption",
+   "text": "evden çalışma günü ✨",
+   "font": "typewriter",
+   "x": 0.05,
+   "y": 0.925,
+   "width": 0.5,
+   "size": 0.03,
+   "align": "left",
+   "color": "white",
+   "shadow": 140,
+   "line_height": 1.25
+  }
+ ]
+}

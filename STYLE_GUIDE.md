@@ -125,3 +125,7 @@ Düğme sticker'ları kullanıcı tarafından beğenilmedi — kullanma.
 
 ## 16. Stil E — editorial / Pinterest (20 Aralık)
 Kapak: arkada manzara, önde kesilmiş portre (ince beyaz çizgi), dev italik serif "benimle / bir gün", üstte küçük harf aralıklı künye, sağ altta tarih künyesi. İç slaytlar: glass flip-saat ortada, küçük sade yazı + tek tük italik serif cümle, koyu cam konum hapı, film grain + vinyet, soluk renk.
+
+## 17. Pinterest referansları (20 Aralık, 2 görsel)
+- **Gün adı hapı + daktilo yazı:** sol altta gri-şeffaf pill (📍 + "Tuesday") ve altında Courier benzeri daktilo yazı ("study with me at home ⭐") → `pill` (`bg:#6B6B6B`, `alpha:115`, `align:left`) + `caption` `font: typewriter`. İki foto kenar boşluksuz üst üste, sıcak tonlu doğal ışık.
+- **"day in my life" kapağı:** ortada çok kalın, sıkı satır aralıklı krem (#F6EFC9) 3 satır başlık (`tiktok_black`, `line_height ≈ 0.8`), üstte küçük "a little moments", altta köşeli parantezli açıklama "[...]", sadece iki sticker (gingham + mavi karalama yıldız).
