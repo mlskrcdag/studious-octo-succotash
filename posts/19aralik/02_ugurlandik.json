@@ -1,0 +1,94 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c19_baba.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "08:30",
+   "x": 0.5,
+   "y": 0.05,
+   "size": 0.05,
+   "style": "solid",
+   "bg_alpha": 235
+  },
+  {
+   "type": "bubble",
+   "text": "uğurlandık",
+   "badge": "🥹",
+   "x": 0.5,
+   "y": 0.125,
+   "size": 0.05,
+   "tail": "left"
+  },
+  {
+   "type": "gold",
+   "x": 0.1,
+   "y": 0.12,
+   "size": 0.12,
+   "rotate": -10
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.4,
+   "size": 0.13,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.12,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.1,
+   "y": 0.5,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.88,
+   "y": 0.9,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.12,
+   "y": 0.9,
+   "size": 0.055
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.25,
+   "y": 0.3,
+   "size": 0.019
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.75,
+   "y": 0.25,
+   "size": 0.019
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c19_tatli.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.12,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "19:00",
+   "x": 0.5,
+   "y": 0.04,
+   "size": 0.05,
+   "style": "solid",
+   "bg_alpha": 235
+  },
+  {
+   "type": "pill",
+   "text": "Harmoné Dolce",
+   "bg": "butter",
+   "x": 0.78,
+   "y": 0.58,
+   "size": 0.04
+  },
+  {
+   "type": "caption",
+   "text": "son tatlılar",
+   "font": "tiktok_bold",
+   "x": 0.78,
+   "y": 0.65,
+   "width": 0.4,
+   "size": 0.038,
+   "color": "#3A3A3A",
+   "shadow": 0
+  },
+  {
+   "type": "bubble",
+   "text": "olay dondurmasındaymış",
+   "badge": "🍦",
+   "x": 0.5,
+   "y": 0.94,
+   "size": 0.04,
+   "tail": "left"
+  },
+  {
+   "type": "gold",
+   "x": 0.07,
+   "y": 0.07,
+   "size": 0.1,
+   "rotate": -10
+  },
+  {
+   "type": "gold",
+   "x": 0.93,
+   "y": 0.8,
+   "size": 0.11,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.92,
+   "y": 0.4,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.07,
+   "y": 0.45,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.88,
+   "y": 0.97,
+   "size": 0.05
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.08,
+   "y": 0.97,
+   "size": 0.05
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.6,
+   "y": 0.55,
+   "size": 0.019
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.25,
+   "y": 0.92,
+   "size": 0.019
+  }
+ ]
+}

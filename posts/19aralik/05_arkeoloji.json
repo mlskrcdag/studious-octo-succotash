@@ -1,0 +1,116 @@
+{
+ "layout": "top_row",
+ "photos": [
+  "photos/c19_muze_cephe.jpg",
+  "photos/c19_yuzukler.jpg",
+  "photos/c19_kupeler.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.45
+  ],
+  [
+   0.45,
+   0.62
+  ],
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.12,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "15:00",
+   "x": 0.5,
+   "y": 0.045,
+   "size": 0.05,
+   "style": "solid",
+   "bg_alpha": 235
+  },
+  {
+   "type": "pill",
+   "text": "Kocaeli Arkeoloji Müzesi",
+   "bg": "butter",
+   "x": 0.5,
+   "y": 0.5,
+   "size": 0.042
+  },
+  {
+   "type": "emoji",
+   "text": "🙇🏼‍♀️",
+   "x": 0.9,
+   "y": 0.5,
+   "size": 0.07,
+   "rotate": 8
+  },
+  {
+   "type": "caption",
+   "text": "eski dönemlerde yapılan takıların ince işçiliklerine hayranım",
+   "font": "tiktok_bold",
+   "x": 0.5,
+   "y": 0.6,
+   "width": 0.86,
+   "size": 0.036,
+   "color": "white",
+   "shadow": 255
+  },
+  {
+   "type": "gold",
+   "x": 0.07,
+   "y": 0.5,
+   "size": 0.1,
+   "rotate": -8
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.1,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.1,
+   "y": 0.15,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.93,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.1,
+   "y": 0.93,
+   "size": 0.05
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.25,
+   "y": 0.3,
+   "size": 0.019
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.75,
+   "y": 0.3,
+   "size": 0.019
+  }
+ ],
+ "split": 0.5
+}

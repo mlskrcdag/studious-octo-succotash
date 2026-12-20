@@ -1,0 +1,126 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c19_marina.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.45
+  ]
+ ],
+ "grade": {
+  "brightness": 0.97,
+  "warmth": 4,
+  "fade": 4,
+  "contrast": 1.06
+ },
+ "elements": [
+  {
+   "type": "shade",
+   "from": "top",
+   "height": 0.42,
+   "alpha": 120
+  },
+  {
+   "type": "cutout",
+   "photo": "photos/c19_ben_rotus.png",
+   "x": 0.42,
+   "y": 1.0,
+   "w": 0.58,
+   "outline": 0.006,
+   "shadow": 130,
+   "grade": {
+    "brightness": 1.06,
+    "contrast": 1.02
+   }
+  },
+  {
+   "type": "title",
+   "text": "benimle bir gün",
+   "font": "tiktok_black",
+   "color": "butter",
+   "x": 0.5,
+   "y": 0.075,
+   "size": 0.115,
+   "shadow": 130
+  },
+  {
+   "type": "caption",
+   "text": "(düğün için annemle kız kıza İzmit'e)",
+   "font": "tiktok_bold",
+   "x": 0.5,
+   "y": 0.152,
+   "width": 0.8,
+   "size": 0.036,
+   "color": "white",
+   "shadow": 220
+  },
+  {
+   "type": "pill",
+   "text": "19 Aralık",
+   "bg": "butter",
+   "x": 0.84,
+   "y": 0.95,
+   "size": 0.036
+  },
+  {
+   "type": "star",
+   "style": "gingham",
+   "x": 0.88,
+   "y": 0.3,
+   "size": 0.055,
+   "rotate": 12
+  },
+  {
+   "type": "star",
+   "style": "scribble",
+   "x": 0.1,
+   "y": 0.27,
+   "size": 0.05,
+   "rotate": -10
+  },
+  {
+   "type": "gold",
+   "x": 0.9,
+   "y": 0.55,
+   "size": 0.12,
+   "rotate": 10
+  },
+  {
+   "type": "gold",
+   "x": 0.1,
+   "y": 0.52,
+   "size": 0.11,
+   "rotate": -8
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.88,
+   "y": 0.78,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.1,
+   "y": 0.78,
+   "size": 0.06
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.22,
+   "y": 0.2,
+   "size": 0.019
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.8,
+   "y": 0.22,
+   "size": 0.019
+  }
+ ]
+}

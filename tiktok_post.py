@@ -48,6 +48,9 @@ FONT_FILES = {
     "sans_light": "Inter-Light.otf",
     "sans_medium": "Inter-Medium.otf",      # flip-clock rakamları
     "sans_bold": "Inter-SemiBold.otf",      # stil C: beyaz kalın başlık
+    "tiktok": "TikTokSans.ttf",             # TikTok'un resmi açık kaynak fontu (değişken eksenli)
+    "tiktok_bold": "TikTokSans.ttf",
+    "tiktok_black": "TikTokSans.ttf",
     "round_bold": "Poppins-SemiBold.ttf",   # stil D: tereyağı sarısı dev başlık
     "serif_italic": "CormorantGaramond-Italic.ttf",  # stil D: italik serif açıklama
     "calibri_bold": "Carlito-Bold.ttf",     # Calibri ile birebir aynı ölçülerde açık kaynak eşdeğeri
@@ -58,10 +61,17 @@ FONT_FILES = {
 _font_cache = {}
 
 
+# değişken font eksenleri: [opsz, wdth, wght, slnt]
+FONT_AXES = {"tiktok": [28, 100, 600, 0], "tiktok_bold": [28, 100, 700, 0], "tiktok_black": [36, 100, 850, 0]}
+
+
 def font(name, size):
     key = (name, int(size))
     if key not in _font_cache:
-        _font_cache[key] = ImageFont.truetype(str(FONTS / FONT_FILES[name]), int(size))
+        f = ImageFont.truetype(str(FONTS / FONT_FILES[name]), int(size))
+        if name in FONT_AXES:
+            f.set_variation_by_axes(FONT_AXES[name])
+        _font_cache[key] = f
     return _font_cache[key]
 
 

@@ -117,3 +117,8 @@ Düğme sticker'ları kullanıcı tarafından beğenilmedi — kullanma.
 - Önde kullanıcı `cutout` (rembg isnet; buket/pürüzlü kısımlar alttan kırpılır, alt kenar tuvalin altına yaslanır).
 - Büyük tereyağı sarısı 3 satır başlık ("benimle / bir / gün"), üstünde küçük beyaz etiket ("ofis günü"), altında parantez yazısı.
 - Sticker yıldızlar: `star` + `style: gingham` (pembe ekose), `style: scribble` (mavi karalama) + altın yıldız.
+
+## 15. Yazı tipi araştırması (20 Aralık)
+- Araştırma: TikTok'un kendi fontu TikTok Sans açık kaynak (OFL, Google Fonts); 2026 altyazı yazılarında kalın/yarı kalın sans öne çıkıyor, script ve ince ağırlıklar caption için geri planda.
+- Seçim: `tiktok_bold` (wght 700) caption, `tiktok_black` (wght 850) kapak başlığı. Poppins (`round_bold`) alternatif olarak duruyor.
+- Okunaklılık: karışık zeminde `caption` + `box`; açık zeminde koyu yazı.

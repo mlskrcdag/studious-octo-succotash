@@ -1,0 +1,110 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/c19_otogar.jpg",
+  "photos/c19_ipad.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ],
+  [
+   0.5,
+   0.55
+  ]
+ ],
+ "grade": {
+  "brightness": 1.04,
+  "warmth": 4,
+  "fade": 5,
+  "contrast": 1.04
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "09:30",
+   "x": 0.5,
+   "y": 0.05,
+   "size": 0.05,
+   "style": "solid",
+   "bg_alpha": 235
+  },
+  {
+   "type": "caption",
+   "text": "yoldayız",
+   "font": "tiktok_bold",
+   "x": 0.3,
+   "y": 0.115,
+   "width": 0.5,
+   "size": 0.044,
+   "color": "#3A3A3A",
+   "shadow": 0
+  },
+  {
+   "type": "bubble",
+   "text": "atatürk dizisine başladım",
+   "badge": "📺",
+   "x": 0.5,
+   "y": 0.58,
+   "size": 0.04,
+   "tail": "left"
+  },
+  {
+   "type": "gold",
+   "x": 0.07,
+   "y": 0.5,
+   "size": 0.12,
+   "rotate": -8
+  },
+  {
+   "type": "gold",
+   "x": 0.93,
+   "y": 0.5,
+   "size": 0.12,
+   "rotate": 10
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.9,
+   "y": 0.2,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.9,
+   "y": 0.33,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "star",
+   "x": 0.1,
+   "y": 0.9,
+   "size": 0.06
+  },
+  {
+   "type": "crayon",
+   "shape": "heart",
+   "x": 0.9,
+   "y": 0.93,
+   "size": 0.055
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.15,
+   "y": 0.3,
+   "size": 0.019
+  },
+  {
+   "type": "star",
+   "style": "white",
+   "x": 0.8,
+   "y": 0.75,
+   "size": 0.019
+  }
+ ]
+}

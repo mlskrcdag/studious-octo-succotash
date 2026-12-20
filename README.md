@@ -41,4 +41,4 @@ Fotoğraflarını referans "day in my life" stiline göre düzenleyen küçük a
   - `doodle` — `shape: arrow | heart | sparkle | underline | circle | swirl`, `size`, `rotate`, `color`
   - `clock` + `style: plain` — "8:45 am" gibi sade saat yazısı
 
-Fontlar `fonts/` içinde (Google Fonts, OFL lisansı; Inter de OFL).
+Fontlar `fonts/` içinde (TikTok Sans dahil; portre rötuşu: `retouch.py`) (Google Fonts, OFL lisansı; Inter de OFL).
