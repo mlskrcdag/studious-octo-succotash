@@ -1,0 +1,64 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/c25_agac.jpg",
+  "photos/c25_tatlilar.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.45
+  ],
+  [
+   0.5,
+   0.3
+  ]
+ ],
+ "grade": {
+  "brightness": 1.02,
+  "saturation": 0.95,
+  "warmth": 6,
+  "fade": 5,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 5,
+  "vignette": 0.2
+ },
+ "elements": [
+  {
+   "type": "caption",
+   "text": "christmas dekorları",
+   "font": "typewriter",
+   "x": 0.5,
+   "y": 0.07,
+   "width": 0.7,
+   "size": 0.04,
+   "box": "#FFFFFF",
+   "box_alpha": 225,
+   "color": "#262626",
+   "shadow": 0,
+   "line_height": 1.2
+  },
+  {
+   "type": "caption",
+   "text": "ben dayanamayıp tatlı da aldık, biter çikolatalı bitiremem diyip gömdüm",
+   "font": "typewriter",
+   "x": 0.3,
+   "y": 0.88,
+   "width": 0.5,
+   "size": 0.032,
+   "color": "#262626",
+   "shadow": 0,
+   "line_height": 1.25
+  },
+  {
+   "type": "star",
+   "style": "gingham",
+   "x": 0.9,
+   "y": 0.52,
+   "size": 0.045,
+   "rotate": 14
+  }
+ ]
+}

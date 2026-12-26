@@ -1,0 +1,55 @@
+{
+ "layout": "full",
+ "photos": [
+  "photos/c25_kedi_petek.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "grade": {
+  "brightness": 1.02,
+  "saturation": 0.95,
+  "warmth": 6,
+  "fade": 5,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 5,
+  "vignette": 0.2
+ },
+ "elements": [
+  {
+   "type": "caption",
+   "text": "o oldu bu oldu, haftayı bitirip yin yogaya geldim. bir bu kediş, bir de biz rahatız",
+   "font": "typewriter",
+   "x": 0.5,
+   "y": 0.82,
+   "width": 0.8,
+   "size": 0.034,
+   "color": "#262626",
+   "shadow": 0,
+   "line_height": 1.25
+  },
+  {
+   "type": "pill",
+   "text": "Seda Günaltay Yoga",
+   "bg": "#6B6B6B",
+   "alpha": 120,
+   "color": "white",
+   "x": 0.5,
+   "y": 0.93,
+   "size": 0.034
+  },
+  {
+   "type": "star",
+   "style": "scribble",
+   "x": 0.88,
+   "y": 0.08,
+   "size": 0.05,
+   "rotate": -12
+  }
+ ]
+}

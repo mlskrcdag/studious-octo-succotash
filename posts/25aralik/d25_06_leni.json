@@ -1,0 +1,87 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/c25_latte.jpg",
+  "photos/c25_sandvic.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.66
+  ],
+  [
+   0.5,
+   0.35
+  ]
+ ],
+ "grade": {
+  "brightness": 1.02,
+  "saturation": 0.95,
+  "warmth": 6,
+  "fade": 5,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 5,
+  "vignette": 0.2
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "15:00",
+   "x": 0.5,
+   "y": 0.06,
+   "size": 0.05
+  },
+  {
+   "type": "caption",
+   "text": "öğleden sonra hem toro'yu kuaföre bıraktık, onu beklerken dışarıdan çalışıyorum",
+   "font": "typewriter",
+   "x": 0.5,
+   "y": 0.2,
+   "width": 0.8,
+   "size": 0.032,
+   "color": "white",
+   "shadow": 230,
+   "line_height": 1.25
+  },
+  {
+   "type": "pill",
+   "text": "Leni Artisan Cafe",
+   "bg": "#6B6B6B",
+   "alpha": 120,
+   "color": "white",
+   "x": 0.5,
+   "y": 0.5,
+   "size": 0.034
+  },
+  {
+   "type": "hand",
+   "text": "brioche sandviç",
+   "x": 0.8,
+   "y": 0.6,
+   "size": 0.056,
+   "rotate": 0,
+   "color": "#262626",
+   "shadow": 0
+  },
+  {
+   "type": "doodle",
+   "shape": "arrow",
+   "x": 0.64,
+   "y": 0.66,
+   "size": 0.1,
+   "rotate": -165,
+   "color": "#262626",
+   "shadow": 0
+  },
+  {
+   "type": "star",
+   "style": "scribble",
+   "x": 0.9,
+   "y": 0.93,
+   "size": 0.05,
+   "rotate": -12
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/c25_sbux_bardak.jpg",
+  "photos/c25_sbux_tablo.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.65
+  ],
+  [
+   0.5,
+   0.95
+  ]
+ ],
+ "grade": {
+  "brightness": 1.02,
+  "saturation": 0.95,
+  "warmth": 6,
+  "fade": 5,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 5,
+  "vignette": 0.2
+ },
+ "elements": [
+  {
+   "type": "hand",
+   "text": "starbuckta şekersiz\nşurup olduğunu yeni\növrendim: şekersiz vanilyalı\nbadem sütlü latte",
+   "x": 0.21,
+   "y": 0.115,
+   "size": 0.05,
+   "rotate": 0,
+   "color": "white",
+   "shadow": 230
+  },
+  {
+   "type": "doodle",
+   "shape": "arrow",
+   "x": 0.3,
+   "y": 0.255,
+   "size": 0.11,
+   "rotate": -55,
+   "color": "white",
+   "shadow": 230
+  }
+ ]
+}

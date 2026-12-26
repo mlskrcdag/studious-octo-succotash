@@ -1,0 +1,67 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/c25_sinema_yazi.jpg",
+  "photos/c25_sinema_salon.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.62
+  ],
+  [
+   0.5,
+   0.55
+  ]
+ ],
+ "grade": {
+  "brightness": 1.02,
+  "saturation": 0.95,
+  "warmth": 6,
+  "fade": 5,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 5,
+  "vignette": 0.2
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "21:00",
+   "x": 0.5,
+   "y": 0.06,
+   "size": 0.05
+  },
+  {
+   "type": "caption",
+   "text": "sen naptın Villeneuve",
+   "font": "typewriter",
+   "x": 0.5,
+   "y": 0.6,
+   "width": 0.8,
+   "size": 0.04,
+   "color": "white",
+   "shadow": 200,
+   "line_height": 1.25
+  },
+  {
+   "type": "pill",
+   "text": "Panora IMAX",
+   "bg": "#6B6B6B",
+   "alpha": 120,
+   "color": "white",
+   "x": 0.5,
+   "y": 0.52,
+   "size": 0.034
+  },
+  {
+   "type": "star",
+   "style": "gingham",
+   "x": 0.88,
+   "y": 0.93,
+   "size": 0.045,
+   "rotate": 14
+  }
+ ]
+}

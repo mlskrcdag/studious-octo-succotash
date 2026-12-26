@@ -1,0 +1,80 @@
+{
+ "layout": "stack2",
+ "photos": [
+  "photos/c25_kahvalti.jpg",
+  "photos/c25_toro_sandalye.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.78
+  ],
+  [
+   0.5,
+   0.62
+  ]
+ ],
+ "grade": {
+  "brightness": 1.02,
+  "saturation": 0.95,
+  "warmth": 6,
+  "fade": 5,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 5,
+  "vignette": 0.2
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "12:30",
+   "x": 0.5,
+   "y": 0.06,
+   "size": 0.05,
+   "color": "#262626"
+  },
+  {
+   "type": "caption",
+   "text": "christmas kahvaltısı da bu kadar çok şey atlattık ama daha gün bitmedi",
+   "font": "typewriter",
+   "x": 0.5,
+   "y": 0.5,
+   "width": 0.82,
+   "size": 0.032,
+   "color": "white",
+   "shadow": 0,
+   "line_height": 1.25,
+   "box": "#000000",
+   "box_alpha": 140
+  },
+  {
+   "type": "hand",
+   "text": "bugün bu çocuğun\nkuaför günü",
+   "x": 0.74,
+   "y": 0.575,
+   "size": 0.05,
+   "rotate": 0,
+   "color": "#262626",
+   "shadow": 0
+  },
+  {
+   "type": "doodle",
+   "shape": "arrow",
+   "x": 0.6,
+   "y": 0.66,
+   "size": 0.1,
+   "rotate": -150,
+   "color": "#262626",
+   "shadow": 0
+  },
+  {
+   "type": "star",
+   "style": "gingham",
+   "x": 0.9,
+   "y": 0.93,
+   "size": 0.048,
+   "rotate": 14
+  }
+ ]
+}

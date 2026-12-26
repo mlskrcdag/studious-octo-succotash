@@ -1,0 +1,75 @@
+{
+ "layout": "stack3",
+ "photos": [
+  "photos/c25_cilt.jpg",
+  "photos/c25_sac_aletleri.jpg",
+  "photos/c25_bioderma.jpg"
+ ],
+ "focus": [
+  [
+   0.5,
+   0.97
+  ],
+  [
+   0.5,
+   0.55
+  ],
+  [
+   0.5,
+   0.1
+  ]
+ ],
+ "grade": {
+  "brightness": 1.02,
+  "saturation": 0.95,
+  "warmth": 6,
+  "fade": 5,
+  "contrast": 1.07
+ },
+ "film": {
+  "grain": 5,
+  "vignette": 0.2
+ },
+ "elements": [
+  {
+   "type": "clock",
+   "time": "06:30",
+   "x": 0.5,
+   "y": 0.045,
+   "size": 0.05
+  },
+  {
+   "type": "star",
+   "style": "gingham",
+   "x": 0.9,
+   "y": 0.12,
+   "size": 0.048,
+   "rotate": 14
+  },
+  {
+   "type": "hand",
+   "text": "duştayken daha nazik\nyüz temizleme jellerini\ntercih ediyorum,\nhassas bi cildiniz varsa mük",
+   "x": 0.3,
+   "y": 0.66,
+   "size": 0.046,
+   "rotate": 0,
+   "color": "white",
+   "shadow": 230
+  },
+  {
+   "type": "doodle",
+   "shape": "arrow",
+   "x": 0.56,
+   "y": 0.76,
+   "size": 0.1,
+   "rotate": -25,
+   "color": "white",
+   "shadow": 200
+  }
+ ],
+ "splits": [
+  0.27,
+  0.25,
+  0.48
+ ]
+}
