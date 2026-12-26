@@ -36,3 +36,5 @@ Stil F — kolaj kapak (20 Aralık, kullanıcı "çok sevdim" dedi, yeni VARSAYI
 25 Aralık postu (Stil F, posts/25aralik/d25_*.json): "ok çık" notları `hand` (Caveat) + beyaz/koyu `doodle arrow`; zeminin açık/koyu olmasına göre renk seç. Fotoğraf kadrajını (`focus` y) tahmin etme, her slaytı küçük önizlemede kontrol et. Saati verilmeyen slaytlara saat koyma. Yeni container'da `photos/` boş gelir (gitignore) — kaynak: /root/.claude/uploads.
 
 Kullanıcı tercihleri (26 Aralık): saatler fotoğrafın dikey ortasına yakın (en üste değil); kapak parantez yazısı el yazısı (`hand`); uzun cümleler birkaç slaytta SMS balonu (`bubble`, uzunsa iki balon üst üste), hepsinde değil; kedi/hayvan fotoğraflarında tatlı emoji (`emoji`: 🐱🤍✨🎀); okunmayan notlarda balon veya `box` kullan.
+
+Pinterest hissi (26 Aralık): hayvan fotoğrafında en fazla 1 küçük emoji; okunmayan notlarda balon yerine `shade` gradyan + daktilo yazı. Balon sadece birkaç slaytta.

@@ -27,6 +27,12 @@
  },
  "elements": [
   {
+   "type": "shade",
+   "from": "top",
+   "height": 0.36,
+   "alpha": 150
+  },
+  {
    "type": "doodle",
    "shape": "arrow",
    "x": 0.35,
@@ -37,20 +43,16 @@
    "shadow": 230
   },
   {
-   "type": "bubble",
-   "text": "starbuckta şekersiz şurup olduğunu yeni öğrendim",
+   "type": "caption",
+   "text": "starbuckta şekersiz şurup olduğunu\nyeni öğrendim:\nşekersiz vanilyalı badem sütlü latte",
+   "font": "typewriter",
    "x": 0.5,
-   "y": 0.075,
-   "size": 0.03,
-   "tail": "left"
-  },
-  {
-   "type": "bubble",
-   "text": "şekersiz vanilyalı badem sütlü latte",
-   "x": 0.5,
-   "y": 0.145,
-   "size": 0.03,
-   "tail": "left"
+   "y": 0.095,
+   "width": 0.95,
+   "size": 0.032,
+   "color": "white",
+   "shadow": 210,
+   "line_height": 1.3
   }
  ]
 }
