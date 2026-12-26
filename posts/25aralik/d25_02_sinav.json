@@ -30,26 +30,14 @@
    "type": "clock",
    "time": "07:00",
    "x": 0.5,
-   "y": 0.05,
+   "y": 0.2,
    "size": 0.05
-  },
-  {
-   "type": "caption",
-   "text": "sınava gitmeden yürüyüşler yapıldı",
-   "font": "typewriter",
-   "x": 0.5,
-   "y": 0.43,
-   "width": 0.8,
-   "size": 0.034,
-   "color": "white",
-   "shadow": 190,
-   "line_height": 1.25
   },
   {
    "type": "clock",
    "time": "08:00",
    "x": 0.5,
-   "y": 0.565,
+   "y": 0.7,
    "size": 0.05,
    "color": "#262626"
   },
@@ -58,7 +46,7 @@
    "text": "geldik, doktora yeterlilik öncesi son final sınavım",
    "font": "typewriter",
    "x": 0.5,
-   "y": 0.66,
+   "y": 0.57,
    "width": 0.8,
    "size": 0.034,
    "color": "#262626",
@@ -66,6 +54,14 @@
    "line_height": 1.25,
    "box": "#FFFFFF",
    "box_alpha": 220
+  },
+  {
+   "type": "bubble",
+   "text": "sınava gitmeden yürüyüşler yapıldı",
+   "x": 0.5,
+   "y": 0.43,
+   "size": 0.034,
+   "tail": "left"
   }
  ]
 }

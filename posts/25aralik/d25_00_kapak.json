@@ -59,15 +59,14 @@
    "rotate": -12
   },
   {
-   "type": "caption",
+   "type": "hand",
    "text": "[son final, kafe & yin yoga]",
-   "font": "tiktok_med",
    "x": 0.5,
    "y": 0.705,
-   "width": 0.8,
-   "size": 0.032,
+   "size": 0.062,
+   "rotate": 0,
    "color": "white",
-   "shadow": 200
+   "shadow": 210
   }
  ],
  "splits": [

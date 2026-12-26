@@ -30,20 +30,8 @@
    "type": "clock",
    "time": "15:00",
    "x": 0.5,
-   "y": 0.06,
+   "y": 0.28,
    "size": 0.05
-  },
-  {
-   "type": "caption",
-   "text": "öğleden sonra hem toro'yu kuaföre bıraktık, onu beklerken dışarıdan çalışıyorum",
-   "font": "typewriter",
-   "x": 0.5,
-   "y": 0.2,
-   "width": 0.8,
-   "size": 0.032,
-   "color": "white",
-   "shadow": 230,
-   "line_height": 1.25
   },
   {
    "type": "pill",
@@ -82,6 +70,22 @@
    "y": 0.93,
    "size": 0.05,
    "rotate": -12
+  },
+  {
+   "type": "bubble",
+   "text": "öğleden sonra hem toro'yu kuaföre bıraktık,",
+   "x": 0.5,
+   "y": 0.09,
+   "size": 0.03,
+   "tail": "left"
+  },
+  {
+   "type": "bubble",
+   "text": "onu beklerken dışarıdan çalışıyorum",
+   "x": 0.5,
+   "y": 0.155,
+   "size": 0.03,
+   "tail": "right"
   }
  ]
 }

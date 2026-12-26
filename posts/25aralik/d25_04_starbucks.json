@@ -27,24 +27,30 @@
  },
  "elements": [
   {
-   "type": "hand",
-   "text": "starbuckta şekersiz\nşurup olduğunu yeni\növrendim: şekersiz vanilyalı\nbadem sütlü latte",
-   "x": 0.21,
-   "y": 0.115,
-   "size": 0.05,
-   "rotate": 0,
+   "type": "doodle",
+   "shape": "arrow",
+   "x": 0.35,
+   "y": 0.245,
+   "size": 0.1,
+   "rotate": -60,
    "color": "white",
    "shadow": 230
   },
   {
-   "type": "doodle",
-   "shape": "arrow",
-   "x": 0.3,
-   "y": 0.255,
-   "size": 0.11,
-   "rotate": -55,
-   "color": "white",
-   "shadow": 230
+   "type": "bubble",
+   "text": "starbuckta şekersiz şurup olduğunu yeni öğrendim",
+   "x": 0.5,
+   "y": 0.075,
+   "size": 0.03,
+   "tail": "left"
+  },
+  {
+   "type": "bubble",
+   "text": "şekersiz vanilyalı badem sütlü latte",
+   "x": 0.5,
+   "y": 0.145,
+   "size": 0.03,
+   "tail": "left"
   }
  ]
 }

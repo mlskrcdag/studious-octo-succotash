@@ -30,20 +30,8 @@
    "type": "clock",
    "time": "21:00",
    "x": 0.5,
-   "y": 0.06,
+   "y": 0.25,
    "size": 0.05
-  },
-  {
-   "type": "caption",
-   "text": "sen naptın Villeneuve",
-   "font": "typewriter",
-   "x": 0.5,
-   "y": 0.6,
-   "width": 0.8,
-   "size": 0.04,
-   "color": "white",
-   "shadow": 200,
-   "line_height": 1.25
   },
   {
    "type": "pill",
@@ -62,6 +50,14 @@
    "y": 0.93,
    "size": 0.045,
    "rotate": 14
+  },
+  {
+   "type": "bubble",
+   "text": "sen naptın Villeneuve",
+   "x": 0.5,
+   "y": 0.6,
+   "size": 0.04,
+   "tail": "right"
   }
  ]
 }
