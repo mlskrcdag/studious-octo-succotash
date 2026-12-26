@@ -785,38 +785,53 @@ def el_crayon(base, e, W, H):
 
 
 def el_bubble(base, e, W, H):
-    """iMessage tarzı mesaj balonu: açık gri yuvarlak kutu + kuyruk, siyah yazı,
-    sol üstünde küçük emoji(ler) (`top`)."""
+    """iMessage tarzı mesaj balonu: açık gri yuvarlak kutu + kuyruk, siyah yazı.
+    `width` (0-1) verilirse metin satırlara bölünür (çok satırlı balon);
+    `tail_at` (0-1) kuyruğun balon boyunca yatay konumu; `top` küçük emojiler; `badge` köşe emojisi."""
     f = font("sans", e.get("size", 0.04) * W)
     txt = e["text"]
-    tw = text_width(txt, f)
     asc, desc = f.getmetrics()
     px, py = f.size * 0.75, f.size * 0.45
-    w, h = tw + px * 2, asc + desc + py * 2
+    if e.get("width"):
+        lines = wrap(txt, f, e["width"] * W - 2 * px)
+    else:
+        lines = [txt]
+    lh = (asc + desc) * 1.12
+    tw = max(text_width(l, f) for l in lines)
+    w, h = tw + px * 2, lh * (len(lines) - 1) + asc + desc + py * 2
     x0 = e.get("x", 0.5) * W - w / 2
     y0 = e.get("y", 0.3) * H - h / 2
     layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     bg = rgba(e.get("bg", "#E9E9EB"))
-    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], radius=h / 2, fill=bg)
+    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], radius=min(h / 2, f.size * 1.15), fill=bg)
+    th = asc + desc + py * 2          # tek satırlık balon yüksekliği: kuyruk ölçüsü
+    yb = y0 + h
     side = e.get("tail", "right")
-    if side == "right":
-        tx = x0 + w - h * 0.25
-        d.polygon([(tx - h * 0.2, y0 + h * 0.6), (tx + h * 0.35, y0 + h * 1.02), (tx + h * 0.05, y0 + h * 0.85),
-                   (tx - h * 0.1, y0 + h * 0.95)], fill=bg)
+    if e.get("tail_at") is not None:
+        tx = x0 + w * e["tail_at"]
     else:
-        tx = x0 + h * 0.25
-        d.polygon([(tx + h * 0.2, y0 + h * 0.6), (tx - h * 0.35, y0 + h * 1.02), (tx - h * 0.05, y0 + h * 0.85),
-                   (tx + h * 0.1, y0 + h * 0.95)], fill=bg)
-    draw_line(layer, (x0 + px, y0 + py), txt, f, rgba(e.get("color", "#111111")))
+        tx = x0 + w - th * 0.25 if side == "right" else x0 + th * 0.25
+    if e.get("tail_at") is not None:
+        # balonun altından aşağı doğru uzanan belirgin kuyruk (bir nesneyi göstermek için)
+        d.polygon([(tx - th * 0.34, yb - th * 0.05), (tx - th * 0.06, yb + th * 0.28), (tx + th * 0.1, yb + th * 0.6),
+                   (tx + th * 0.2, yb + th * 0.24), (tx + th * 0.4, yb - th * 0.05)], fill=bg)
+    elif side == "right":
+        d.polygon([(tx - th * 0.2, yb - th * 0.4), (tx + th * 0.35, yb + th * 0.02), (tx + th * 0.05, yb - th * 0.15),
+                   (tx - th * 0.1, yb - th * 0.05)], fill=bg)
+    else:
+        d.polygon([(tx + th * 0.2, yb - th * 0.4), (tx - th * 0.35, yb + th * 0.02), (tx - th * 0.05, yb - th * 0.15),
+                   (tx + th * 0.1, yb - th * 0.05)], fill=bg)
+    for i, ln in enumerate(lines):
+        draw_line(layer, (x0 + px, y0 + py + i * lh), ln, f, rgba(e.get("color", "#111111")))
     if e.get("top"):
-        draw_line(layer, (x0 + h * 0.1, y0 - f.size * 0.95), e["top"], font("sans", f.size * 0.8), (0, 0, 0, 255))
+        draw_line(layer, (x0 + th * 0.1, y0 - f.size * 0.95), e["top"], font("sans", f.size * 0.8), (0, 0, 0, 255))
     if e.get("badge"):
         em = _emoji_img(e["badge"], f.size * 1.7)
         if em:
             em = em.rotate(-12, resample=Image.BICUBIC, expand=True)
             layer.alpha_composite(em, (int(x0 + w - em.width * 0.7), int(y0 - em.height * 0.55)))
-    shadowed(base, layer, h * 0.1, e.get("shadow", 40))
+    shadowed(base, layer, th * 0.1, e.get("shadow", 40))
 
 
 def el_gold(base, e, W, H):

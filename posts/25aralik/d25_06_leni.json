@@ -29,7 +29,7 @@
   {
    "type": "clock",
    "time": "15:00",
-   "x": 0.5,
+   "x": 0.27,
    "y": 0.28,
    "size": 0.05
   },
@@ -73,19 +73,13 @@
   },
   {
    "type": "bubble",
-   "text": "öğleden sonra hem toro'yu kuaföre bıraktık,",
+   "text": "öğleden sonra hem toro'yu kuaföre bıraktık, onu beklerken dışarıdan çalışıyorum",
    "x": 0.5,
-   "y": 0.09,
-   "size": 0.03,
-   "tail": "left"
-  },
-  {
-   "type": "bubble",
-   "text": "onu beklerken dışarıdan çalışıyorum",
-   "x": 0.5,
-   "y": 0.155,
-   "size": 0.03,
-   "tail": "right"
+   "y": 0.14,
+   "size": 0.034,
+   "width": 0.82,
+   "tail": "right",
+   "tail_at": 0.74
   }
  ]
 }
