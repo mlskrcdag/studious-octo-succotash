@@ -38,3 +38,5 @@ Stil F — kolaj kapak (20 Aralık, kullanıcı "çok sevdim" dedi, yeni VARSAYI
 Kullanıcı tercihleri (26 Aralık): saatler fotoğrafın dikey ortasına yakın (en üste değil); kapak parantez yazısı el yazısı (`hand`); uzun cümleler birkaç slaytta SMS balonu (`bubble`, uzunsa iki balon üst üste), hepsinde değil; kedi/hayvan fotoğraflarında tatlı emoji (`emoji`: 🐱🤍✨🎀); okunmayan notlarda balon veya `box` kullan.
 
 Pinterest hissi (26 Aralık): hayvan fotoğrafında en fazla 1 küçük emoji; okunmayan notlarda balon yerine `shade` gradyan + daktilo yazı. Balon sadece birkaç slaytta.
+
+Planner (28 Aralık): `planner/` = kullanıcının 2027 dijital planner'ı (artifact, slug 8e4e4d9f-63b1-489f-9493-495d7828ee24; bordo saten, Bodoni Moda + Great Vibes + Jost). Değişiklikte aynı artifact'ı güncelle; kayıtlı veri `data/users/<id>` altında, öğe başına bir belge (`k` alanı tür), kimlikleri ve alan adlarını bozma.

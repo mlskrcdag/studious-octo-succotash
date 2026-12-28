@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>2027 planner</title>
+<meta name="claude:search" content="Kişisel dijital planner ve yaşam paneli. Günlük görevler, haftanın üç önceliği, takvim, aylık ve yıllık hedefler, notlar, vizyon panosu, döngü, sağlık, spor, öğün, şükran, kitaplık ve para takibi tutulur; bir asistana soru sorulur. Bordo saten zemin, pembe kartlar, ince serif başlıklar. Life planner, dashboard, ajanda.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="satin" width="640" height="420" aria-hidden="true"></canvas>
+<div id="app">
+  <nav id="side" aria-label="Bölümler"></nav>
+  <main id="main" tabindex="-1"><h1 class="script">2027</h1><p class="lead">Planner açılıyor…</p></main>
+</div>
+<nav id="tabs" aria-label="Kısayollar"></nav>
+<button id="fab" data-a="chat" aria-label="Asistanı aç"></button>
+<section id="chat" hidden aria-label="Asistan"></section>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp,image/gif" hidden aria-label="Fotoğraf seç">
+<script src="core.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
