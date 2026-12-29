@@ -195,3 +195,12 @@ dialog .chips button[data-c]{border:0}
 @media(max-width:820px){.book{grid-template-columns:minmax(0,1fr)}.pg:first-child{border-radius:8px 8px 0 0;box-shadow:none}.pg:nth-child(2){border-radius:0 0 8px 8px;box-shadow:none}.medals{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.quick{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:0 16px 6px;scrollbar-width:none}.quick button{flex:none}.rings{flex-direction:column;gap:14px}.rings>div{width:100%}.rings button{font-size:13px}.rings button .ring{--s:46px!important}.folders{grid-template-columns:repeat(2,minmax(0,1fr))}.hab{grid-template-columns:minmax(0,1fr)}.pg{grid-template-columns:minmax(0,1fr)}.pg section{min-height:0}.book{padding-right:52px}.head{gap:8px 10px}}
 @media(prefers-reduced-motion:no-preference){dialog[open],#chat{animation:in .18s ease-out}@keyframes in{from{opacity:0;translate:0 8px}}}
+
+.closing{display:grid;grid-template-columns:1fr 1.4fr;gap:20px}.closing p{margin-bottom:12px}
+kbd{font:500 14px var(--sans);min-width:52px;color:var(--acc)}
+.set .btn{flex:none}
+body.minimode #app{display:block}body.minimode #side,body.minimode #tabs,body.minimode #fab{display:none!important}
+body.minimode main{height:100%;padding:16px}
+.mhead{display:flex;align-items:center;gap:12px;margin-bottom:14px}.mhead h1{font-size:30px;margin-right:auto}
+.mwater{display:flex;align-items:center;gap:12px}.mwater span{flex:1;text-align:center}.mwater .btn:disabled{opacity:.45;cursor:default}
+@media(max-width:700px){.closing{grid-template-columns:1fr}}

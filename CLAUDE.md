@@ -40,3 +40,5 @@ Kullanıcı tercihleri (26 Aralık): saatler fotoğrafın dikey ortasına yakın
 Pinterest hissi (26 Aralık): hayvan fotoğrafında en fazla 1 küçük emoji; okunmayan notlarda balon yerine `shade` gradyan + daktilo yazı. Balon sadece birkaç slaytta.
 
 Planner (28 Aralık): `planner/` = kullanıcının 2027 dijital planner'ı (artifact, slug 8e4e4d9f-63b1-489f-9493-495d7828ee24; bordo saten, Bodoni Moda + Great Vibes + Jost). Değişiklikte aynı artifact'ı güncelle; kayıtlı veri `data/users/<id>` altında, öğe başına bir belge (`k` alanı tür), kimlikleri ve alan adlarını bozma.
+
+Planner uygulaması ve widget (29 Aralık): `planner/desk.js` = bilgisayar uygulaması (kurulum, mini pencere, bildirim, menü çubuğu), hızlı ekle, akşam kapanışı, yedek, .ics. Yetenek bildirimi: assets, db, sample, ui, user, desktop, downloads (hepsi birlikte gönderilmeli). `planner-widget/` = iPhone/iPad widget'ı (ayrı artifact, slug ad013463-72b5-4929-9556-95a07b79d156); planner verisini okuyamaz, kendi sayacı var. `log` anahtarını ve ayar anahtarlarını (habits, dailyGoal) bozma.

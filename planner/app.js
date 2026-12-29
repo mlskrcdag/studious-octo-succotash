@@ -94,6 +94,7 @@ $('#file').addEventListener('change',async e=>{const f=e.target.files[0];e.targe
 // yazılmakta olan alanları koruyarak çiz
 const dirtyF=el=>el.id&&el.value!==el.defaultValue;
 function render(){
+  document.body.classList.toggle('minimode',st.view==='mini');
   const m=$('#main'),a=document.activeElement,keep=[...m.querySelectorAll('input,textarea')].filter(x=>!x.dataset.in&&x.type!=='range'&&(dirtyF(x)||x===a)).map(x=>[x.id,x.value]),fid=m.contains(a)?a.id:'',sel=fid&&a.selectionStart;
   paint(st.view==='hedefler'?+st.gm.slice(5)-1:PAL[cfg().pal]?+cfg().pal:0);
   const bars={local:window.claude?.use?'Kalıcı kayıt bu görünümde yok; yazdıkların yalnızca bu tarayıcıda durur.':'',slow:'Kayıtlarına henüz ulaşılamadı. Bağlanınca burası kendiliğinden güncellenecek.',dead:'Kayıtlarına bağlantı kesildi. Sayfayı yenileyip tekrar dene.'}[mode];
@@ -101,7 +102,7 @@ function render(){
   keep.forEach(([i,v])=>{const e=document.getElementById(i);if(e&&!(e.dataset.ch&&i!==fid))e.value=v});
   if(fid){const e=document.getElementById(fid);if(e){e.focus({preventScroll:true});try{e.setSelectionRange(sel,sel)}catch{}}}
   const li=([v,l,i])=>`<button data-a="go" data-v="${v}" ${st.view===v?'aria-current="page"':''}>${ic(i)}${l}</button>`;
-  $('#side').innerHTML=`<b>2027 Planner</b>${li(['ara','Ara','find'])}`+NAV.map(([h,...x])=>`<small>${h}</small>${x.map(li).join('')}`).join('');
+  $('#side').innerHTML=`<b>2027 Planner</b>${sideX()}${li(['ara','Ara','find'])}`+NAV.map(([h,...x])=>`<small>${h}</small>${x.map(li).join('')}`).join('')+sideApp();
   $('#tabs').innerHTML=[['ana','Ana','home'],['takvim','Takvim','cal'],['hedefler','Hedefler','flag'],['notlar','Notlar','note']].map(li).join('')+`<button data-a="menu">${ic('menu')}Menü</button>`}
 rerender=render;
 
@@ -163,5 +164,6 @@ hot?.snapshot(()=>({st,chat,chatOpen,q:[...document.querySelectorAll('#main inpu
 function start(d){if(d?.st){Object.assign(st,d.st);chat=d.chat||[];chatOpen=!!d.chatOpen;back=d}render();
   connect(()=>{render();if(ready&&back){const b=back;back=null;(b.q||[]).forEach(([i,v])=>{const e=document.getElementById(i);if(e)e.value=v});if(b.modal)openForm(b.modal.name,b.modal.id,b.modal.def,b.modal.vals)}});
   window.claude?.use?.('sample').then(x=>{ai=x;drawChat();if(st.view==='astroloji')render()}).catch(()=>{});
+  appStart();
   window.claude?.use?.('assets').then(x=>{assets=x;canUp=!!x;if(st.view==='pano')render()}).catch(()=>{})}
 hot?.ready?hot.ready(start):start(hot?.data);

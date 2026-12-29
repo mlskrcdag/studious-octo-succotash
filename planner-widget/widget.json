@@ -1,0 +1,27 @@
+{
+ "skill": "f578aba9.1d7f82cb",
+ "harness": "1.1",
+ "name": "Planner Bugün",
+ "prompt": "2027 planner'ımı telefonumda widget olarak istiyorum: günün tarihi, su sayacı, günlük alışkanlıklarım ve planner'ı açma",
+ "input": true,
+ "look": {
+  "level": 3,
+  "style": "Folder tabs",
+  "idea": "What is left of today at a glance",
+  "hero": "Glasses today over the goal",
+  "archetype": "tiles",
+  "palette": "burgundy folder on pink",
+  "type": "default, count 34"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
