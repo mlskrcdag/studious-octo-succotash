@@ -2,3 +2,9 @@ photos/
 output/
 __pycache__/
 ornekler/
+
+# widget denetleyicisinin ürettiği dosyalar
+planner-widget/*
+!planner-widget/widget.js
+!planner-widget/widget.json
+!planner-widget/look.json
