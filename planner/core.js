@@ -23,7 +23,8 @@ const IC={home:'M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10',cal:'M4 6h16v14H4zM4 10h16M
 const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[n]}"/></svg>`;
 
 const GC={beden:['Beden','#d1385c','pulse'],para:['Para','#1f8a5b','cash'],is:['İş','#3a74c9','work'],doktora:['Doktora','#34499c','cap'],okuma:['Okuma','#c08a12','book'],ogrenme:['Öğrenme','#168f98','lamp'],ev:['Ev','#d4672c','home'],kisisel:['Kişisel','#8c4bb5','heart']};
-const EC={kisisel:['Kişisel','#c99a2e'],randevu:['Randevu','#4f9a72'],ev:['Ev','#8a6bc4'],is:['İş','#4c82c9'],doktora:['Doktora','#34499c'],spor:['Spor','#cf4d72']};
+const EC={kisisel:['Kişisel','#c99a2e'],randevu:['Randevu','#4f9a72'],ev:['Ev','#8a6bc4'],is:['İş','#4c82c9'],doktora:['Doktora','#34499c'],spor:['Spor','#cf4d72'],google:['Google','#2f8f9a']};
+const ecol=e=>e.col||EC[e.cat]?.[1];
 const NC=['#f9e4e8','#f8eebf','#dcefe1','#d9e8f7','#e6dff6','#f6f0ea'];
 const PAL=[['#6b1024','#f9e8ea'],['#8f2c4c','#fbe6ec'],['#55602a','#f0f2e0'],['#73504e','#f5eae7'],['#2f6148','#e6f2ea'],['#96482f','#fbebe3'],['#17566a','#e2f0f4'],['#8a4a5c','#f9e8ec'],['#6f5214','#f7efda'],['#74300f','#faeadd'],['#4a1d5c','#f1e6f6'],['#0e4c38','#e2f0ea']];
 
@@ -65,9 +66,9 @@ let tt;
 function toast(m,label,fn){clearTimeout(tt);const b=document.createElement('div');b.textContent=m;if(fn){const x=document.createElement('button');x.textContent=label;x.onclick=()=>{fn();$('#toast').replaceChildren()};b.append(x)}$('#toast').replaceChildren(b);tt=setTimeout(()=>$('#toast').replaceChildren(),fn?7000:3500)}
 function put(o,quiet){
   if(!ready){toast('Kayıtların henüz yüklenmedi, birazdan tekrar dene.');return null}
-  o={...o,id:o.id||nid()};items.set(o.id,o);mark(o.id);if(!quiet)rerender();return o}
+  o={...o,id:o.id||nid()};items.set(o.id,o);mark(o.id);touched(o);if(!quiet)rerender();return o}
 const patch=(id,p,q)=>get(id)&&put({...get(id),...p},q);
-function drop(id,msg='Silindi'){const o=get(id);if(!o||!ready)return;items.delete(id);mark(id);rerender();toast(msg,'Geri al',()=>put(o))}
+function drop(id,msg='Silindi'){const o=get(id);if(!o||!ready)return;items.delete(id);mark(id);touched(o,1);rerender();toast(msg,'Geri al',()=>put(o))}
 function mark(id){if(mode==='local'){try{localStorage.setItem('planner27',JSON.stringify([...items.values()]))}catch{}return}dirty.add(id);work()}
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 async function work(){
@@ -98,7 +99,7 @@ async function connect(done){
   }catch{clearTimeout(timer);mode='dead';done()}}
 
 // ortak hesaplar
-const eventsOn=d=>all('ev').filter(e=>e.date===d||e.rep&&e.date<d&&D(e.date).getDay()===D(d).getDay()).sort((a,b)=>min(a.s)-min(b.s));
+const eventsOn=d=>[...all('ev').filter(e=>e.date===d||e.rep&&e.date<d&&D(e.date).getDay()===D(d).getDay()),...gOn(d)].sort((a,b)=>min(a.s)-min(b.s));
 const tasksOn=d=>all('task').filter(t=>t.date===d||d===today()&&t.date<d&&(!t.done||t.doneAt===d)).sort((a,b)=>(a.ord||0)-(b.ord||0));
 const cur=()=>cfg().cur||'₺';
 const money=n=>cur()+Math.round(n).toLocaleString('tr-TR');

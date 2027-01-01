@@ -29,7 +29,7 @@ async function save(filename,data,ok){
   catch(e){toast({declined:'Dosya kaydedilmedi.',rate_limited:'Kayıt penceresi zaten açık. Kapatıp tekrar dene.',host_unavailable:'Bu uygulama dosya kaydedemiyor. Planner\'ı tarayıcıda açıp dene.'}[e?.code]||'Dosya bu görünümde kaydedilemiyor.')}}
 AX.backup=()=>{if(ready)save(`planner-yedek-${today()}.json`,JSON.stringify({planner:2027,date:today(),items:[...items.values()]}),'Yedek hazır')};
 AX.restore=()=>$('#bfile').click();
-const KIND=new Set(['ayar','task','top','ev','goal','year','note','chal','vis','gun','ogun','gym','book','tx','inv','shop','wheel','rev',...NEWK]);
+const KIND=new Set(['gcfg','ayar','task','top','ev','goal','year','note','chal','vis','gun','ogun','gym','book','tx','inv','shop','wheel','rev',...NEWK]);
 const safeKey=/^(date|m|yr|k|s|e|start|end|week|doneAt|asset|tex|size|tone|st|dir|rep|cat|last|time|bday)$/;
 function readBackup(o){
   if(!o||o.planner!==2027||!Array.isArray(o.items))return null;
